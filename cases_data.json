@@ -40,11 +40,11 @@
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "",
     "status": "Open",
-    "summary": "",
+    "summary": "Lawsuit filed against City of Birmingham and Nebius Inc. for a datacenter they are building 160 ft from Humane Society’s future campus. They claim that City and Nebius coordinated for fast tracking reviews without proper due process.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements\n",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.independent.co.uk/news/world/americas/alabama-dog-shelter-ai-data-center-b3023333.html",
       "https://www.wbrc.com/2026/07/10/greater-birmingham-humane-society-files-lawsuit-seeking-review-approval-process-data-center/"
@@ -191,7 +191,7 @@
     "id": "city-of-niagara-falls-v-niagra-falls-redevelopment-llc-e1872",
     "shortName": "City of Niagara Falls v. Niagra Falls Redevelopment, LLC",
     "citation": "City of Niagara Falls v. Niagra Falls Redevelopment, LLC, E187224/2025, (State of New York Supreme Court, filed April 23, 2025)",
-    "docket": "2:26-cv-00064",
+    "docket": "E187224/2025",
     "filingDisplay": "April 23, 2025",
     "yearFiled": "2025",
     "location": "New York",
@@ -203,11 +203,11 @@
     "category": "Common Law: Property",
     "docketLink": "https://iapps.courts.state.ny.us/webcivil/FCASSearch?param=P",
     "status": "Closed",
-    "summary": "",
+    "summary": "The dispute is between the city of Niagara Falls and a development firm, Niagara Falls Redevelopment (NFR), which is trying to build a data center next to an area where the city is planning to build an arena. The city settled the suit and will pay $4.029M to the NFR for cost and expenses incurred by NFR who is being required to convey a portion of their project area to the city.\n",
     "documents": [],
     "lawType": "Common Law",
     "secondaryCategory": "",
-    "lastUpdated": "September 14, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.wivb.com/news/local-news/niagara-county/niagara-falls/settlement-to-be-voted-on-to-end-dispute-between-niagara-falls-development-company/"
     ]
@@ -253,7 +253,7 @@
     "category": "Corporate Tax, Securities and Lobbying: Securities",
     "docketLink": "https://www.bloomberglaw.com/product/blaw/document/X1Q6P0VDLM82",
     "status": "Open",
-    "summary": "",
+    "summary": "Between November 2025 and August 2026, Innventure made statements regarding Accelsius’ agreement with DarkNX to develop an AI data center in Ontario. In May 2026, Morpheus Research questioned the project’s existence, causing Innventure’s stock to fall 8.42%. In August 2026, Innventure disclosed that Accelsius removed the project from its internal bookings and suspended its 2026 financial targets, causing a 55% stock decline the next day. A class action lawsuit was brought by Innventure investors in the U.S. District Court for the Southern District of New York, alleging securities fraud under Sections 10(b) and 20(a) of the Securities Exchange Act of 1934. \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -403,9 +403,9 @@
     ]
   },
   {
-    "id": "imperial-valley-computer-manufacturing-llc-vs-imperial-irrig",
+    "id": "imperial-valley-comput-mfg-llc-v-imperial-irrigation-dist-no",
     "shortName": "Imperial Valley Computer Manufacturing, LLC vs. Imperial Irrigation District",
-    "citation": "Imperial Valley Computer Manufacturing, LLC vs. Imperial Irrigation District",
+    "citation": "Imperial Valley Comput. Mfg., LLC v. Imperial Irrigation Dist., No. ECU004774 (Cal. Super. Ct., Imperial Cnty. filed June 5, 2026).",
     "docket": "ECU004774",
     "filingDisplay": "June 5, 2026",
     "yearFiled": "2026",
@@ -418,11 +418,11 @@
     "category": "Environmental Law: Water Rights and Usage",
     "docketLink": "https://imperialcourt.org/WebCaseSearch/",
     "status": "Open",
-    "summary": "Imperial Valley Computer Manufacturing (IVCM) sued the Imperial Irrigation District (IID) after IID denied IVCM's April 22, 2026 application for industrial water service, seeking roughly 260–287 million gallons (about 880 acre-feet) of Colorado River water annually to cool its proposed 330-megawatt AI data center. IVCM alleges IID broke its own rules by denying an industrial applicant the right to combine water rights from contiguous, commonly-owned parcels — a \"farm unit\" consolidation IID routinely permits for agricultural users — and contends there is \"no rational basis\" for IID to treat industrial and agricultural water-reallocation requests differently. IVCM describes the request as a \"last resort\" after months of failed negotiations for recycled wastewater with the cities of El Centro and Imperial, and says the request represents a small fraction (roughly 0.03%) of IID's total Colorado River allocation; the suit asks the court to order IID to reconsider or approve the water-service application.\n",
+    "summary": "Imperial Valley Computer Manufacturing, LLC filed a petition against the Imperial Irrigation District (IID) concerning water service for a proposed 330 MW data center in Imperial County, California. The developer challenged Imperial Irrigation District's refusal to provide industrial water service for the facility and sought a writ of mandate and declaratory relief. The case remained pending, with a case management conference scheduled for 12/02/2026.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.ivpressonline.com/news/city-of-imperial-sues-county-to-halt-massive-data-center-project-city-of-el-centro/article_df62d7e7-49e4-496f-b55a-70743e48792e.html",
       "https://www.kpbs.org/news/environment/2026/01/22/4-takeaways-from-kpbs-investigation-into-a-massive-data-center-project-in-imperial-county"
@@ -444,7 +444,7 @@
     "category": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements",
     "docketLink": "https://www.starkcjis.org/#/case/detail/CPC/2026CV01795",
     "status": "Open",
-    "summary": "",
+    "summary": "This is a dispute under the Ohio Open Meetings Act and the Ohio Revised Code concerning municipal approvals for a data center development in Perry Township, Stark County. On Sep. 1, township residents filed suit against the Perry Township Board of Trustees, Panattoni Development Co. Inc., Hall of Fame Owner LLC, and other local government entities. Plaintiffs alleged the Board unlawfully discussed and voted on a March 2026 tax-exemption resolution following an executive session without proper public notice, that the resolution's title was vague, and that an October 2025 amended noise ordinance exceeds the township's statutory authority. The case is still open until Oct. 8. Two municipal defendants have filed motions to dismiss; other defendants have secured extensions to respond, and the court hasn't ruled on the issue.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "Land Use Planning and Zoning: Substantive Planning Decisions",
@@ -628,11 +628,11 @@
     "category": "Information/Records Requests/Elections and Ballot Measures",
     "docketLink": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2025CV000521&countyNo=45",
     "status": "Open",
-    "summary": "",
+    "summary": "This case was filed in the city of Port Washington by a resident when their open records request for a Vantage data center project went unanswered. The project is for an $8 Billion project of Vantage Data Centers. The petitioner is requesting the city to enter a \"community benefit agreement\" which would provide tangible benefits to the residents impacted by the development. Motion to dismiss the lawsuit was denied.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://biztimes.com/uihlein-family-member-files-lawsuit-over-records-tied-to-port-washington-data-center/",
       "https://wisconsinwatch.org/2026/03/wisconsin-data-center-secrecy-ndas-nondisclosure-agreements-communities-scrutiny/",
@@ -719,9 +719,9 @@
     ]
   },
   {
-    "id": "mcnerney-et-al-v-city-of-fort-meade",
+    "id": "mcnerney-v-city-of-fort-meade-no-2026ca002488a000ba-fla-cir-",
     "shortName": "McNerney,  et al. v. City of Fort Meade",
-    "citation": "McNerney,  et al. v. City of Fort Meade",
+    "citation": "McNerney v. City of Fort Meade, No. 2026CA002488A000BA (Fla. Cir. Ct., Polk Cnty. filed May 14, 2026).",
     "docket": "2026CA002488A000BA",
     "filingDisplay": "May 14, 2026",
     "yearFiled": "2026",
@@ -734,19 +734,19 @@
     "category": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements",
     "docketLink": "https://pro.polkcountyclerk.net/PRO/PublicSearch/Details/2lJtxdiKoPcZl065F0j17ycFEb0rbznqQ9ZyQQz27-27-K9w%3d",
     "status": "Open",
-    "summary": "George McNerney and four other Fort Meade, Florida residents — organized as the \"Watchdogs of Fort Meade\" — filed two lawsuits on May 14, 2026 against the City of Fort Meade after its City Commission voted 5-0 on April 14, 2026 to approve a 20-year development agreement for a $2.6 billion, 4.4-million-square-foot Stonebridge hyperscale AI data center campus on a 1,300-acre former phosphate mine, despite 40 of 41 public commenters speaking in opposition. One suit, a petition for writ of certiorari, alleges the city failed to properly notify residents of key hearings held in 2025 and never adequately reviewed whether the project was compatible with the surrounding neighborhood before approval; the Florida Department of Commerce separately called the city's review \"fundamentally flawed\" and criticized the developer's water-demand estimates as significantly understated. Plaintiffs ask the court to void the city's approval; they have also launched a recall campaign against three city commissioners.\n",
+    "summary": "Five Fort Meade residents filed a petition for writ of certiorari challenging the approval of a proposed industrial data center development made by the City of Fort Meade. Residents alleged that the approval made the property's land use industrial and its zoning classification heavy industrial, violating the Land Development Code and Chapter 163 of the Florida Statutes. Petitioners request that the court quash the development order.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.theledger.com/story/news/politics/government/2026/06/23/fort-meade-lawsuit-hyperscale-data-center-deal/90642858007/?gnt-cfr=1&gca-cat=p&gca-uir=false&gca-epti=z111401p000750c000750e002200v111401&gca-ft=159&gca-ds=sophi"
     ]
   },
   {
-    "id": "greene-et-al-v-nebius-inc-et-al",
+    "id": "greene-v-nebius-inc-no-01-cv-2026-902109-00-ala-cir-ct-jeffe",
     "shortName": "Greene et al. v. Nebius Inc. et al",
-    "citation": "Greene et al. v. Nebius Inc. et al",
+    "citation": "Greene v. Nebius, Inc., No. 01-CV-2026-902109.00 (Ala. Cir. Ct., Jefferson Cnty. filed May 13, 2026).",
     "docket": "01-CV-2026-902109.00",
     "filingDisplay": "May 13, 2026",
     "yearFiled": "2026",
@@ -759,11 +759,11 @@
     "category": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements",
     "docketLink": "https://htv-prod-media.s3.amazonaws.com/files/oxmoor-greenebrown-v-nebius-filed-complaint-6a05020864a69.pdf",
     "status": "Open",
-    "summary": "Birmingham, Alabama residents Madelyn Greene and David Butler filed a class-action lawsuit against Nebius and the City of Birmingham over the proposed \"Birmingham AI Factory,\" a 300-megawatt AI data center campus near Oxmoor Valley. Plaintiffs allege the city allowed the project to proceed without required zoning approvals or public hearings, contending the site's mixed-use zoning does not permit a hyperscale facility and that any \"grandfathered\" development rights tied to a prior building on the site were lost when that building was demolished. The suit further challenges the adequacy of approval for a proposed power substation and switching station — which failed to receive enough votes from the city's Zoning Board of Adjustment in March 2026 — and an internal city attorney memo the plaintiffs say improperly tried to override that board's action; plaintiffs seek to halt construction and recover damages for property values and quality of life.\n",
+    "summary": "Madelyn Greene and David Butler filed a class action against the City of Birmingham, its Zoning Board of Adjustment and Nebius entities. Plantiffs alleged that the project violated Birmingham's mixed-use zoning requirements, challenging project permits and development conduct.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.birminghamtimes.com/2026/05/birmingham-residents-file-class-action-lawsuit-over-proposed-nebius-ai-facility/"
     ]
@@ -860,11 +860,11 @@
     "category": "Constitutional Law: Separation of Powers",
     "docketLink": "https://xchange.utcourts.gov/XchangeWEB/XchangeWebServlet",
     "status": "Open",
-    "summary": "",
+    "summary": "In June 2026, Alliance for a Better Utah and local Box Elder County residents filed a state constitutional lawsuit in the Utah Third Judicial District Court seeking to declare unconstitutional state actions granting authority to the Military Installation Development Authority (MIDA) to bypass local land-use laws for the proposed Stratos AI data center development. The plaintiffs seek declaratory relief and an injunction to halt project approvals and state infrastructure support.\n",
     "documents": [],
     "lawType": "Constitutional Law",
     "secondaryCategory": "",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.ksl.com/article/51605931/oleary-digital-box-elder-county-press-court-to-dismiss-data-center-foes-lawsuit",
       "https://kutv.com/news/local/non-profit-sues-mida-utah-lawmakers-for-unconstitutional-box-elder-data-center-plans"
@@ -1028,7 +1028,7 @@
   {
     "id": "marana-citizens-for-ethical-and-transparent-gov-t-v-town-of-",
     "shortName": "Marana Citizens for Ethical and Transparent Gov't v. Town of Marana",
-    "citation": "Marana Citizens for Ethical and Transparent Gov't v. Town of Marana",
+    "citation": "Marana Citizens for Ethical and Transparent Gov't v. Town of Marana, 2 CA-CV 2026-0174 (Ariz. Ct. of App. ",
     "docket": "2 CA-CV 2026-0174",
     "filingDisplay": "May 7, 2026",
     "yearFiled": "2026",
@@ -1041,11 +1041,11 @@
     "category": "Information/Records Requests/Elections and Ballot Measures",
     "docketLink": "https://www.appeals2.az.gov/ODSPlus/caseInfolast.cfm?caseID=135757",
     "status": "Closed",
-    "summary": "",
+    "summary": "The plaintiffs (Marana Citizens for Ethical and Transparent Government) and co-appellant Fremont Peak Properties, LLC appealed the Superior Court's ruling in May of 2026 to the Arizona Court of Appeals. They challenged the trial court's ruling on the validity of their referendum petitions. On September 29, 2026, the Arizona Court of Appeals affirmed the summary judgment in favor of the Town of Marana, holding that the referendum petitions failed to strictly comply with statutory formatting and attachment requirements by omitting Exhibit A.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "September 10, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": []
   },
   {
@@ -1162,7 +1162,7 @@
     "id": "greene-v-nebius-inc-cv-2026-902109-jefferson-cty-circuit-ct-",
     "shortName": "Greene v. Nebius, Inc.",
     "citation": "Greene v. Nebius, Inc., CV-2026-902109 (Jefferson Cty. Circuit Ct., filed May 13, 2026)",
-    "docket": "CV-2026-903990",
+    "docket": "CV-2026-902109",
     "filingDisplay": "May 13, 2026",
     "yearFiled": "2026",
     "location": "Alabama",
@@ -1174,11 +1174,11 @@
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "",
     "status": "Open",
-    "summary": "",
+    "summary": "Residents filed suit against Nebius and the City of Birmingham about zoning rules violations, failure to provide notices and pollution. This is a class-action lawsuit. The lawsuit wants to stop the construction of a 300 MW AI computing campus. The lawsuit centers around a proposed power substation and switching station tied to the project and notes that both require special approval and the application allegedly failed to receive enough votes.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "Common Law: Torts",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.wbrc.com/2026/07/11/judge-rules-oxmoor-valley-neighbors-lawsuit-against-nebius-data-center-can-proceed/"
     ]
@@ -1199,11 +1199,11 @@
     "category": "Information/Records Requests/Elections and Ballot Measures",
     "docketLink": "https://xchange.utcourts.gov/XchangeWEB/XchangeWebServlet",
     "status": "Open",
-    "summary": "",
+    "summary": "The plaintiffs, members of a local citizen organization Box Elder Accountability Referendum (BEAR) filed a lawsuit in the Utah First Judicial District Court challenging county commission decisions that reject citizen referendum applications against a proposed multi-thousand-acre Stratos AI data center. The plaintiffs seeks to compel county officials to certify the referendum applications and allow the ballot measure process to proceed.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.hjnews.com/news/local/bear-appeals-referendum-denial-over-stratos-data-center-project/article_a097de5a-c4e8-41ba-9e64-4225eaa17959.html",
       "https://www.sltrib.com/news/2026/06/03/box-elder-data-center-opponents/"
@@ -1449,11 +1449,11 @@
     "category": "Information/Records Requests/Elections and Ballot Measures",
     "docketLink": "https://www.supremecourt.ohio.gov/Clerk/ecms/#/caseinfo/2026/0906",
     "status": "Closed",
-    "summary": "",
+    "summary": "Residents of Trenton, OH, turned in a petition to trigger a citywide vote on banning data centers. The city council passed an emergency ordinance halting the petition. The residents sued the council, and the Ohio Supreme Court unanimously held that the council had a constitutional duty to put the petition to a vote. Trenton will hold a special election to vote on the petition.\n",
     "documents": [],
     "lawType": "Constitutional Law",
     "secondaryCategory": "",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.courtnewsohio.gov/cases/2026/SCO/0901/261035.asp"
     ]
@@ -1576,11 +1576,11 @@
     "category": "Environmental Law: Water Rights and Usage",
     "docketLink": "https://caselookup.nmcourts.gov/caselookup/app",
     "status": "Open",
-    "summary": "",
+    "summary": "The Center for Biological Diversity petitioned the New Mexico Supreme Court arguing that the Office of the State Engineer broke state law late last year when it signed off on drilling an emergency well for the Project Jupiter data center’s construction site without first providing public notice or holding a hearing. Plaintiffs and amici argue the Office of the State Engineer ignored its own guidelines when it approved the drilling of an emergency well for Project Jupiter late last year. They also argue that such emergency approvals should only be granted for issues threatening crop loss or serious economic loss. The New Mexico Supreme Court issued two unanimous orders in this case that paused a pending New Mexico Environment Department air quality permit hearing and halted water use from an emergency well drilled in 2025 for the data center’s construction site. The New Mexico Supreme Court later lifted their stay while allowing a district court case to proceed.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "September 14, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://sourcenm.com/2026/09/03/new-mexico-ag-backs-environmental-groups-challenging-project-jupiter-before-state-supreme-court/"
     ]
@@ -1601,7 +1601,7 @@
     "category": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements",
     "docketLink": "https://portal-txguadalupe.tylertech.cloud/PublicAccess/CaseDetail.aspx?CaseID=1055714",
     "status": "Open",
-    "summary": "",
+    "summary": "In December 2024 and April 2025, the Guadalupe County Commissioners Court approved a tax abatement and development agreement for the Palomino Alpha data center. In April 2026, the Commissioners Court also approved a $500 million property tax abatement and development agreement for the CloudBurst data center. In July 2026, local residents and the Data Center Action Coalition filed a lawsuit against the Commissioners Court, arguing violations of the Texas Open Meetings Act, Texas Tax Code, and state conflicts-of-interest laws. The lawsuit seeks to invalidate the approvals and prevent the development of both data centers by having the agreements declared void and unenforceable.  \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "Corporate: Tax",
@@ -2068,7 +2068,7 @@
     "category": "Energy Law: RTOs, FERC, DOE",
     "docketLink": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=EL26-101-000&sub_docket=All&dt_from=1960-01-01&dt_to=2026-09-23&chklegadata=false&pageNm=dsearch&date_range=custom&search_type=docket&date_type=filed_date&sub_docket_q=Allsub&sid=b5aa7149-2878-4989-b9c1-a791fe4168a2",
     "status": "Closed",
-    "summary": "",
+    "summary": "Oklo filed a complaint with The Federal Energy Regulatory Commission to reverse PJM Interconnection’s decision to withdraw from a 750-MW, mixed technology project in Virginia from its current interconnection study cycle. The Federal Energy Regulatory Commission rejected Oklo’s complaint, stating that Oklo failed to show that PJM violated any of its rules when it withdrew the project. However, the Commission also stated that in order to meet growing demand in the PJM region, it is critical that PJM collaborate with project developers before, during, and after the interconnection application process to ensure guidance and expectations are clearly understood and properly implemented. Five other complaints are pending at FERC that contend that PJM improperly dropped projects from its current interconnection study cycle. \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -2162,9 +2162,9 @@
     ]
   },
   {
-    "id": "freemont-peak-properties-llc-v-town-of-marana",
+    "id": "fremont-peak-properties-llc-v-town-of-marana-c20261773-pima-",
     "shortName": "Freemont Peak Properties, LLC v. Town of Marana",
-    "citation": "Freemont Peak Properties, LLC v. Town of Marana",
+    "citation": "Fremont Peak Properties, LLC v. Town of Marana, C20261773 (Pima Cnty. Super. Ct., filed March 4, 2026). ",
     "docket": "C20261773",
     "filingDisplay": "March 4, 2026",
     "yearFiled": "2026",
@@ -2177,11 +2177,11 @@
     "category": "Information/Records Requests/Elections and Ballot Measures",
     "docketLink": "https://wwww.cosc.pima.gov/PublicDocs/7UPr8LSzJwUU1Yu7hhUO7DQV-AnTsJDjcPIzTUFVlxvy97nMVv5qjPAsunLwK-pd",
     "status": "Appealed",
-    "summary": "",
+    "summary": "The plaintiff Fremont Peak Properties, LLC challenged the handling of two rezoning referendum petitions in the Pima County Superior Court. The Superior Court granted summary judgment in favor of the Town in early 2026. On September 29, 2026, the Arizona Court of Appeals affirmed the ruling: the petitions were legally invalid due to omitted exhibits and the filed petitions could not be withdrawn by the committee.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "September 10, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://tucson.com/news/local/government-politics/article_9efa8af5-3d7d-45b8-9609-0869eeb7a1b8.html",
       "https://news.azpm.org/p/azpmnews/2026/5/4/229588-no-ballot-vote-for-marana-data-center-after-court-backs-town-clerks-decision/"
@@ -2215,7 +2215,7 @@
   {
     "id": "marana-citizens-for-ethical-and-transparent-gov-t-v-town-of-",
     "shortName": "Marana Citizens for Ethical and Transparent Gov't v. Town of Marana",
-    "citation": "Marana Citizens for Ethical and Transparent Gov't v. Town of Marana",
+    "citation": "Marana Citizens for Ethical and Transparent Gov't v. Town of Marana, C20261567(Pima Cnty. Super. Ct., filed Feb. 23, 2026). ",
     "docket": "C20261567",
     "filingDisplay": "February 23, 2026",
     "yearFiled": "2026",
@@ -2228,11 +2228,11 @@
     "category": "Information/Records Requests/Elections and Ballot Measures",
     "docketLink": "https://wwww.cosc.pima.gov/PublicDocs/3GGy6NQpAh88WtZz38U6TvCp8Hq7oSGx8Ukj9O4GUgAqjkpAVy4wVLruZ4sLlNXY",
     "status": "Appealed",
-    "summary": "",
+    "summary": "In February 2026, Marana Citizens for Ethical and Transparent Government (MCETG) and Fremont Peak Properties, LLC filed separate actions in the Pima County Superior Court challenging the Town of Marana's administrative handling of two rezoning referendum petitions. The plaintiffs contested both the Town Clerk’s refusal to permit the referendum committee to withdraw the signed petitions and her subsequent rejection of the petitions for failing to strictly comply with statutory attachment requirements. The Superior Court granted summary judgment in favor of the Town of Marana, ruling that the Town Clerk properly rejected the withdrawal request and correctly refused to transmit the defective petitions.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "September 10, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://news.azpm.org/p/azpmnews/2026/5/4/229588-no-ballot-vote-for-marana-data-center-after-court-backs-town-clerks-decision/"
     ]
@@ -2241,7 +2241,7 @@
     "id": "demers-v-digi-power-x-inc-1-26-cv-00672-w-d-n-y-filed-april-",
     "shortName": "Demers v. Digi Power X Inc.",
     "citation": "Demers v. Digi Power X Inc., 1:26-cv-00672, (W.D.N.Y., filed April 6, 2026)",
-    "docket": "E187224/2025",
+    "docket": "1:26-cv-00672",
     "filingDisplay": "April 6, 2026",
     "yearFiled": "2026",
     "location": "New York",
@@ -2253,11 +2253,11 @@
     "category": "Common Law: Torts",
     "docketLink": "https://www.courtlistener.com/docket/73151360/demers-v-digi-power-x-inc/?filed_after=&filed_before=&entry_gte=&entry_lte=&order_by=desc",
     "status": "Open",
-    "summary": "",
+    "summary": "Data center developer Digi Power is a defendant in a class action lawsuit primarily over alleged noise pollution. Digi Power is a cryptocurrency mining operator that runs fans 24hrs/day causing noise and vibrations. The plaintiffs claim the data center is a nuisance and they are unable to enjoy their outdoor activities and life because of the noise. They have also asked the court to determine the long-term impact on their health from the noise pollution. They are looking for monetary damages, injunctive relief, punitive damages and creation of a medical monitoring program for residents impacted by chronic noise exposure.\n",
     "documents": [],
     "lawType": "Common Law",
     "secondaryCategory": "",
-    "lastUpdated": "September 13, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.datacenterdynamics.com/en/news/digi-power-x-sued-over-noise-from-new-york-crypto-mining-site/"
     ]
@@ -2278,7 +2278,7 @@
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "https://www.searchiqs.com/paluz/ImageViewerMP.aspx?CustomView=Search%20Results&SelectedDoc=C|672784&SelectedRowIndex=0",
     "status": "Open",
-    "summary": "",
+    "summary": "In August 2025, Brewster Land Co. filed a zoning validity challenge with the Dorrance Township Zoning Hearing Board under Pennsylvania zoning law, arguing that the township’s ordinance unlawfully excluded data centers and prevented its proposed development. In September 2025, the township amended its ordinance to permit data centers in industrial zones, but Brewster’s property remained ineligible because it was zoned for highway business use. In May 2026, the board unanimously rejected Brewster’s challenge, finding that the amended ordinance did not effectively ban data centers. Brewster appealed to the Luzerne County Court of Common Pleas. Brewster seeks to overturn the board’s decision, arguing that the ordinance fails to provide a reasonable path to approval. The appeal remains pending, and the board has not yet filed a formal response. \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -2288,9 +2288,9 @@
     ]
   },
   {
-    "id": "mcnerney-et-al-v-city-of-fort-meade",
+    "id": "mcnerney-v-city-of-fort-meade-no-2026ca003001a000ba-fla-cir-",
     "shortName": "McNerney,  et al. v. City of Fort Meade",
-    "citation": "McNerney,  et al. v. City of Fort Meade",
+    "citation": "McNerney v. City of Fort Meade, No. 2026CA003001A000BA (Fla. Cir. Ct., Polk Cnty. filed May 14, 2026).",
     "docket": "2026CA003001A000BA",
     "filingDisplay": "May 14, 2026",
     "yearFiled": "2026",
@@ -2303,11 +2303,11 @@
     "category": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements",
     "docketLink": "https://pro.polkcountyclerk.net/PRO/PublicSearch/Details/OelQQewaM27-27-qfRQYXkJVmGCxUXqagH5BnUq9R2eZQYIs%3d",
     "status": "Open",
-    "summary": "George McNerney and four other Fort Meade, Florida residents — organized as the \"Watchdogs of Fort Meade\" — filed two lawsuits on May 14, 2026 against the City of Fort Meade after its City Commission voted 5-0 on April 14, 2026 to approve a 20-year development agreement for a $2.6 billion, 4.4-million-square-foot Stonebridge hyperscale AI data center campus on a 1,300-acre former phosphate mine, despite 40 of 41 public commenters speaking in opposition. One suit, a petition for writ of certiorari, alleges the city failed to properly notify residents of key hearings held in 2025 and never adequately reviewed whether the project was compatible with the surrounding neighborhood before approval; the Florida Department of Commerce separately called the city's review \"fundamentally flawed\" and criticized the developer's water-demand estimates as significantly understated. Plaintiffs ask the court to void the city's approval; they have also launched a recall campaign against three city commissioners.\n",
+    "summary": "Five Fort Meade residents sued the City of Fort Meade over municipal approvals for an industrial data center. Plantiffs alleged that the City's development approvals were negligent for not following a mandatory state review process.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.theledger.com/story/news/politics/government/2026/06/23/fort-meade-lawsuit-hyperscale-data-center-deal/90642858007/?gnt-cfr=1&gca-cat=p&gca-uir=false&gca-epti=z111401p000750c000750e002200v111401&gca-ft=159&gca-ds=sophi"
     ]
@@ -2379,11 +2379,11 @@
     "category": "Common Law: Property",
     "docketLink": "https://www.courtlistener.com/docket/71045728/adair-v-marathon-digital-holdings-inc/",
     "status": "Open",
-    "summary": "",
+    "summary": "In August 2025, Hood County residents Robert Adair, Donna Rhea Adair, David Blankenship, and numerous other individual plaintiffs (including the Blankenships, Boyds, Brownings, Pearsons, Hensels, Lakeys, Lathers, Websters, Potts, Rawles, Rhodes, Shaddens, and Weeks) filed a private nuisance and personal injury lawsuit in the 335th Judicial District Court of Hood County, Texas against Marathon Dig. Holdings, Inc. challenging continuous sound, low-frequency vibrations, and health impacts caused by a large-scale bitcoin mining data center in Granbury, Texas. It was removed based on diversity jurisdiction on August 6, 2025, to the U.S. District Court for the Northern District of Texas for ongoing litigation.\n",
     "documents": [],
     "lawType": "Common Law",
     "secondaryCategory": "",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.hcnews.com/stories/this-case-has-taken-a-left-turn",
       "https://finance.yahoo.com/markets/crypto/articles/nine-texas-residents-sue-mara-135751118.html"
@@ -2483,11 +2483,11 @@
     "category": "Other",
     "docketLink": "https://tascat.tas.gov.au/home",
     "status": "Open",
-    "summary": "",
+    "summary": "The George Town Council (Tasmania, Australia) previously approved a 288-megawatt data center from AI data center company Firmus Technologies. However, the Council's approval came with 15 conditions. On September 10, Firmus submitted an appeal to the Tasmanian Civil and Administrative Tribunal (TASCAT), seeking to vary the conditions. Firmus has called the conditions unreasonable, stating that the rule would stop it from using generators during periods of energy market stress. The data centre proposal has attracted staunch opposition from the community. \n",
     "documents": [],
     "lawType": "Foreign or N/A",
     "secondaryCategory": "",
-    "lastUpdated": "September 21, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.abc.net.au/news/2026-09-15/firmus-technologies-lodge-tascat-appeal-for-generator-use/107144572"
     ]
@@ -2550,9 +2550,9 @@
     ]
   },
   {
-    "id": "data-foundry-inc-v-city-of-austin",
+    "id": "data-foundry-inc-v-city-of-austin-620-s-w-3d-692-tex-2021",
     "shortName": "Data Foundry, Inc. v. City of Austin",
-    "citation": "Data Foundry, Inc. v. City of Austin",
+    "citation": "Data Foundry, Inc. v. City of Austin, 620 S.W.3d 692 (Tex. 2021).",
     "docket": "D-1-GN-17-000937",
     "filingDisplay": "March 3, 2017",
     "yearFiled": "2017",
@@ -2565,18 +2565,18 @@
     "category": "Constitutional Law: Takings",
     "docketLink": "N/A",
     "status": "Closed",
-    "summary": "Data Foundry, Inc., an internet service provider operating data centers in Austin, sued the City of Austin over rates charged by Austin Energy, the city-owned electric utility, alleging the rates are unjust, unreasonable, excessive, confiscatory, discriminatory, and constitute a taking. The trial court dismissed Data Foundry's claims for lack of standing; the Fourteenth Court of Appeals held Data Foundry had standing but still affirmed dismissal of the claims on other grounds. On April 9, 2021, the Texas Supreme Court held that Data Foundry has standing as a ratepayer to challenge generally applicable municipal utility rates without needing to show an injury distinct from other ratepayers, reversed the courts below in part, and remanded the case to the trial court for further proceedings on the merits of the rate challenge.\n",
+    "summary": "Data Foundry, Inc., an Austin internet service provider, sued the City of Austin challenging electricity rates for Austin Energy, alleging that the rates were illegal, unenforceable, excessive, and discriminatory. It sought declaratory relief invalidating the rate ordinance and an injunction against the enforcement. The trial court dismissed the lawsuit for lack of standing, and the court of appeals affirmed the dismissal of some claims but not all. In 2021, the Texas Supreme Court held that Data Foundry had standing, reversed the dismissal of its remaining claims, and remanded the case. Following remand, the parties filed an agreed motion to dismiss, and the trail court entered an agreed dismissal order on 12/30/2022, closing the case.\n",
     "documents": [],
     "lawType": "Constitutional Law",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 2, 2026",
     "media": []
   },
   {
     "id": "bolisetty-satyanarayana-v-the-state-of-andhra-pradesh-w-p-pi",
     "shortName": "Bolisetty Satyanarayana v. The State of Andhra Pradesh W.P.",
-    "citation": "Bolisetty Satyanarayana v. The State of Andhra Pradesh W.P. (PIL) No. 24905/2026 and No. 137 of 2026\n",
-    "docket": "",
+    "citation": "Bolisetty Satyanarayana v. The State of Andhra Pradesh W.P. (PIL) No. 24905/2026 and No. 137 of 2026",
+    "docket": "No. 24905/2026",
     "filingDisplay": "June 19, 2026",
     "yearFiled": "2026",
     "location": "India",
@@ -2588,11 +2588,11 @@
     "category": "Other",
     "docketLink": "https://aphc.gov.in/",
     "status": "Open",
-    "summary": "",
+    "summary": "The case is about a hyperscale data center developed for Google and about environmental clearances in India. The Andhra Pradesh High Court’s chief justice ordered additional hearings on the permit and land use processes involved. The petitioner alleged a number of procedural irregularities and claimed that there was no data localization submitted for the project as required by the public records act and the data center was barely a km (less than a mile) from eco-sensitive zone of a reserve forest which meant it required scrutiny by the central government. The project also involves a massive potential increase in energy consumption for the local region with the project's permits allowing for 2.5 GW in power to be used which is equivalent to 1/3 of the area's 55 million residents' annual energy demand.\n",
     "documents": [],
     "lawType": "Foreign or N/A",
     "secondaryCategory": "",
-    "lastUpdated": "September 14, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.thehindu.com/news/national/andhra-pradesh/proper-environmental-clearances-cannot-be-given-a-go-by-says-high-court-cj-in-vizag-data-centre-case/article71385465.ece",
       "https://valueaddvc.com/pulse/google-15-billion-india-data-center-opposition-2026",
@@ -2775,9 +2775,9 @@
     ]
   },
   {
-    "id": "national-cre-holdings-llc-et-al-v-hood-cty-texas-et-al",
+    "id": "national-cre-holdings-l-l-c-v-hood-county-no-c2026226-355th-",
     "shortName": "National CRE Holdings LLC, et al. v. Hood Cty. Texas, et al.",
-    "citation": "National CRE Holdings LLC, et al. v. Hood Cty. Texas, et al.",
+    "citation": "National CRE Holdings, L.L.C. v. Hood County, No. C2026226 (355th Dist. Ct., Hood County, Tex. filed May 7, 2026), appeal docketed, No. 02-26-00471-CV (Tex. App.—Fort Worth July 21, 2026).",
     "docket": "C2026226",
     "filingDisplay": "May 7, 2026",
     "yearFiled": "2026",
@@ -2790,11 +2790,11 @@
     "category": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements",
     "docketLink": "https://texasscorecard.com/wp-content/uploads/2026/07/Verified-Original-Petition-and-Application-for-TRO_AAE0079F.pdf",
     "status": "Appealed",
-    "summary": "National CRE Holdings (an affiliate of Starwood Capital Group) and Greenland Capital LLC (owner of MARA Holdings) sued Hood County, arguing that the county's failure to approve or reject their proposed \"Project Red\" and \"Project Yellow\" data center concept plans within 30 days meant the projects were automatically approved under the Texas Local Government Code's \"shot clock\" provision. The county countered that the 30-day deadline never applied because the submitted materials did not meet the statutory definition of \"development plans\" requiring formal review. On July 20, 2026, Judge Bryan Bufkin dismissed the developers' lawsuit and ruled it could not be refiled in its current form, preserving the county's ability to review the projects' impacts on local water resources and infrastructure before construction; the developers have filed a notice of appeal to the Second Court of Appeals.\n",
+    "summary": "National CRE Holdings, LLC and Greenland Capital LLC sued Hood County over the approval of two proposed hyperscale data centers, Project Red (~139 acres) and Project Yellow (~538 acres). Plantiffs alleged that their concept plan was automatically approved under Texas Local Government Code §§ 232.0025 and 232.00285 as the County failed to act within 30 days. They also challenged the County's subsequent adoption of additional data center development requirements, seeking temporary and permanent injunctive relief. On 07/14/2026, the trial court reportedly granted the County's plea to the jurisdiction and dismissed the case with prejudice. Plantiffs appealed to the Texas Second Court of Appeals.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://texasscorecard.com/local/data-center-developers-appeal-hood-county-judges-ruling-rejecting-automatic-approval-argument/"
     ]
@@ -3029,7 +3029,7 @@
   {
     "id": "oracle-am-cloud-services-llc-v-public-serv-comm-n-of-wisc-20",
     "shortName": "Oracle Am. Cloud Services, LLC v. Public Serv. Comm'n of Wisc.",
-    "citation": "Oracle Am. Cloud Services, LLC v. Public Serv. Comm'n of Wisc., 2026CV000256, (Ozaukee Cnty Circuit Ct., filed June 19, 2026)\n\n",
+    "citation": "Oracle Am. Cloud Services, LLC v. Public Serv. Comm'n of Wisc., 2026CV000256, (Ozaukee Cnty Circuit Ct., filed June 19, 2026)",
     "docket": "2026CV000256",
     "filingDisplay": "June 19, 2026",
     "yearFiled": "2026",
@@ -3042,11 +3042,11 @@
     "category": "Energy Law: State PUCs",
     "docketLink": "",
     "status": "Closed",
-    "summary": "",
+    "summary": "Oracle's filed a lawsuit against Wisconsin utility regulators, the Public Service Commission of Wisconsin. Oracle is partnering with Open AI and Vantage Data Centers for $15Billion which may require 1.3GW of energy to power it. Oracle sued because of county requirements of additional financial support requirements which may potentially require $100M annual payments from Oracle. Oracle then voluntarily withdrew the case to be dismissed. Environmental group \"Clean Wisconsin\" had intervened in the case defending the additional financial requirements which include A- from S&P and A3 from Moody's for credit ratings or cash with the aim to safeguard consumers and the community in the future.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "Common Law: Property",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.wpr.org/news/oracle-sues-wisconsin-utility-regulators-psc-financial-requirements-data-centers",
       "https://www.wpr.org/news/oracle-drops-wisconsin-suit-financial-requirements-data-centers"
@@ -3468,11 +3468,11 @@
     "category": "Environmental Law: Pollution Control",
     "docketLink": "https://caselookup.nmcourts.gov/caselookup/app",
     "status": "Closed",
-    "summary": "",
+    "summary": "New Energy Economy, a clean energy organization, filed a petition in The New Mexico Supreme Court to pause an air quality permit hearing for the hyperscale data center under construction in Doña Ana County. New Energy Economy argued that the hearing was premature since a natural gas pipeline needed to fuel the project had not cleared its own regulatory hurdles. In August 2026, the New Mexico Supreme Court paused the air quality permit hearing. Project Jupiter’s developers then requested the New Mexico Supreme Court to partially resume proceedings.  The New Mexico Supreme Court unanimously denied the request in September 2026 without further comment. The New Mexico Supreme Court later lifted their stay, but the permit proceedings remain delayed as of November 2026 per statements by the state and the developer. \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "September 14, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.newsfromthestates.com/article/new-mexicos-top-court-denies-project-jupiter-request-partially-resume-air-quality-case"
     ]
@@ -3705,11 +3705,11 @@
     "category": "Constitutional Law: Due Process",
     "docketLink": "https://www.courtlistener.com/docket/74660001/cal-realty-llc-v-city-of-gibraltar/",
     "status": "Open",
-    "summary": "",
+    "summary": "CAL Realty, a data center developer, sued the city of Gibraltar, Michigan, over their 1-year data center moratorium. They claim that their proposed data center at the former steel mill site was permitted under city's zoning ordinance. Under the moratorium, a waiver can be granted to an applicant if the council determines that the proposed data center would not impact the health and safety of its residents. The plaintiff’s lawsuit focuses on the timing of their application and the passage of the moratorium. The developer claims it was specifically created to suspend or defeat review of their pending application\n",
     "documents": [],
     "lawType": "Constitutional Law",
     "secondaryCategory": "Constitutional Law: Equal Protection",
-    "lastUpdated": "September 14, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.cbsnews.com/detroit/news/raedan-acquisition-sues-gibraltar-data-center-moratorium/",
       "https://www.freep.com/story/news/politics/2026/08/20/data-center-moratorium-gibraltar-raeden-lawsuit/91367873007/"
@@ -3872,9 +3872,9 @@
     ]
   },
   {
-    "id": "haley-v-x-ai-corp",
+    "id": "haley-v-x-ai-corp-no-3-26-cv-00148-mpm-rp-n-d-miss-filed-jun",
     "shortName": "Haley v. X.AI Corp.",
-    "citation": "Haley v. X.AI Corp.",
+    "citation": "Haley v. X.AI Corp., No. 3:26-cv-00148-MPM-RP (N.D. Miss. filed June 8, 2026).",
     "docket": "3:26-cv-00148",
     "filingDisplay": "June 8, 2026",
     "yearFiled": "2026",
@@ -3887,11 +3887,11 @@
     "category": "Common Law: Property",
     "docketLink": "https://www.courtlistener.com/docket/73458129/haley-v-xai-corp/",
     "status": "Open",
-    "summary": "Jason Haley, Preston Herrington, and Taylor Logsdon filed a putative class-action lawsuit — on behalf of a class potentially including more than 10,000 residents of Southaven and Horn Lake, Mississippi — against X.AI Corp., SpaceX, and subsidiary MZX Tech, alleging that gas-fired turbines powering xAI's \"Colossus\" AI data center campus (which grew from roughly 3 to 57 turbines in under a year) create a public and private nuisance through near-constant roaring, humming, and low-frequency vibrations audible and felt in nearby homes 24 hours a day. Plaintiffs assert claims for private nuisance, public nuisance, negligence, negligence per se, and negligent infliction of emotional distress, and seek damages for loss of use and enjoyment of property, diminished property values, and emotional distress, as well as injunctive relief requiring the defendants to abate the noise.\n",
+    "summary": "3 Mississippi homeowners filed a class action against X.AI Corp., Space Exploration Technologies Corp., and MZX Tech LLC over noise and vibrations from gas-fired turbines which supply electricity to X. AI's data centers. Plantiffs alleged that the facility's operation substantially interfered with community residents' use and disrupted sleep, causing physical discomfort and diminishing residential property value. They asserted causes of action like private nuisance and public nuisance and sought compensatory and punitive damages and injunctive relief.\n",
     "documents": [],
     "lawType": "Common Law",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.13newsnow.com/article/news/nation-world/lawsuit-xai-spacex-data-center-residents/507-9cc740b4-9246-4b6a-a067-f7aca8a02b87"
     ]
@@ -3900,7 +3900,7 @@
     "id": "anderson-v-stivender-cv-2026-903990-jefferson-cty-circuit-ct",
     "shortName": "Anderson v. Stivender,",
     "citation": "Anderson v. Stivender, CV-2026-903990 (Jefferson Cty. Circuit Ct., filed Sept. 5, 2026)",
-    "docket": "26CV000456-180",
+    "docket": "CV-2026-903990",
     "filingDisplay": "September 5, 2026",
     "yearFiled": "2026",
     "location": "Alabama",
@@ -3912,11 +3912,11 @@
     "category": "Common Law: Torts",
     "docketLink": "",
     "status": "Open",
-    "summary": "",
+    "summary": "This suit was filed by a financial shareholder of Regions Bank who had sold the property for a Nebius data center development in Birmingham. Immediately after this sale, was solid twice more on the same day with its price rising from $17.2M to $83.5M. The bank shareholder alleges this caused an illegal loss of $66.3M to the bank.\n",
     "documents": [],
     "lawType": "Common Law",
     "secondaryCategory": "Common Law: Property",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.wbrc.com/2026/09/09/lawsuit-claims-regions-bank-lost-66-million-land-deal-tied-nebius-data-center-site/"
     ]
@@ -3965,7 +3965,7 @@
     "category": "Common Law: Contract Disputes Among Developers",
     "docketLink": "https://www.courtlistener.com/docket/73673010/powerhouse-hillwood-holding-llc-v-commonwealth-edison-company/",
     "status": "Open",
-    "summary": "",
+    "summary": "This dispute is pending in the U.S. District Court for the Northern District of Illinois. Commonwealth Edison (ComEd) sent the Federal Energy Regulatory Commission (FERC) a notice of cancellation to cancel the transmission security agreement related to a 1.8-GW, $20-billion data center that PowerHouse Hillwood is planning in Joliet, Illinois. On Aug. 14, PowerHouse Hillwood urged FERC to reject ComEd’s notice of cancellation. PowerHouse Hillwood contends that the transmission security agreements developed by Exelon’s utilities, including ComEd, vary, unlike pro forma agreements, and reflect the utilities’ monopoly power.  \n",
     "documents": [],
     "lawType": "Common Law",
     "secondaryCategory": "",
@@ -4095,11 +4095,11 @@
     "category": "Other",
     "docketLink": "https://www.capetown.gov.za/Departments/Development%20Management%20Department",
     "status": "Open",
-    "summary": "",
+    "summary": "In August 2026, a housing rights organization (Housing Assembly) and and a UK technology justice group (Foxglove), challenged the Municipal Planning Tribunal’s approval of Equinix’s land-use application for the King Air Industrial precinct. The Housing Assembly and Foxglove’s challenge has two main grounds: inadequate public participation and insufficient information before the tribunal. The Housing Assembly and Foxglove seek to set aside the tribunal’s decision and require any fresh application to be considered with complete information and with meaningful engagement with surrounding communities. The approval remains suspended until the appeal has been finalized and a final decision has been made.  \n",
     "documents": [],
     "lawType": "Foreign or N/A",
     "secondaryCategory": "",
-    "lastUpdated": "September 28, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://mg.co.za/the-green-guardian/2026-09-21-housing-group-challenges-cape-town-approval-of-equinix-data-centre/"
     ]
@@ -4656,7 +4656,7 @@
     "category": "Energy Law: State PUCs",
     "docketLink": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=56693&ItemMatch=Equal&DocumentType=ALL&SortOrder=Ascending",
     "status": "Closed",
-    "summary": "",
+    "summary": "In summer 2024, Entergy Texas filed an application with the Public Utility Commission of Texas to seek approval for the two gas plants. Both plants were approved by the Public Utility Commission of Texas (PUCT) in 2025 and are expected to begin serving customers in 2028. The two natural gas facilities will add more than 1,200 MW of generation capacity to Texas. Entergy Texas is investing in new infrastructure through its Southeast Texas Energy Plan, also known as STEP Ahead.  \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -4692,9 +4692,9 @@
     ]
   },
   {
-    "id": "stines-et-al-v-primeblock-operations-llc-et-al",
+    "id": "stines-v-primeblock-operations-llc-no-1-26-cv-00225-w-d-n-c-",
     "shortName": "Stines et al v. PrimeBlock Operations, LLC et al",
-    "citation": "Stines et al v. PrimeBlock Operations, LLC et al",
+    "citation": "Stines v. PrimeBlock Operations, LLC, No. 1:26-cv-00225 (W.D.N.C. removed Aug. 7, 2026).",
     "docket": "1:26-cv-00225",
     "filingDisplay": "August 7, 2026",
     "yearFiled": "2026",
@@ -4707,11 +4707,11 @@
     "category": "Common Law: Property",
     "docketLink": "",
     "status": "Open",
-    "summary": "Murphy, North Carolina residents Judith Stines and William Huffman filed a proposed class-action lawsuit against California-based Bitcoin-mining company PrimeBlock, its affiliate Exponential Digital LLC (formerly Ankr Mining Solutions), and contractor Innotech Z Inc., alleging that a cryptocurrency-mining and AI data center operating since mid-2021 emits unrelenting noise from its servers, generators, and cooling systems — reaching as high as 90 decibels — that has \"shattered\" the rural community's quality of life and diminished property values for an estimated 1,000 property owners within a two-mile radius. Plaintiffs assert claims for private and public nuisance, negligence, gross negligence, and willful or wanton conduct, alleging the operators have refused to invest in basic noise-abatement measures such as soundproof barriers or vibration-dampening equipment, and seek both compensatory and punitive damages on behalf of the proposed class.\n",
+    "summary": "Judith Stines and William Huffman brought a proposed class action against PrimeBlock Operations, LLC concerning noise and vibrations from a cryptocurrency mining and data center facility in Murphy, North Carolina. Plaintiffs alleged that the operating facility interfered with nearby residents' use and enjoyment of their properties and sought compensatory and punitive damages. Plaintiffs moved to remand the case to state court after the defendant Innotech Z, Inc. removed the action from Cherokee County Superior Court to federal court.\n",
     "documents": [],
     "lawType": "Common Law",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.law360.com/articles/2511658/-crypto-data-center-noise-has-shattered-nc-town-suit-says"
     ]
@@ -5263,11 +5263,11 @@
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "",
     "status": "Closed",
-    "summary": "",
+    "summary": "Nebius Inc. dropped the lawsuit voluntarily against the county which it had started due to confusion surrounding special exception request for power infrastructure\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://abc3340.com/news/local/ai-data-company-nebius-voluntarily-drops-lawsuit-against-birmingham-zoning-board"
     ]
@@ -5288,11 +5288,11 @@
     "category": "Common Law: Property",
     "docketLink": "",
     "status": "Open",
-    "summary": "",
+    "summary": "The plaintiff, a local community advocacy association, filed a private nuisance lawsuit in the 335th Judicial District Court of Hood County, Texas alleging private nuisance and environmental impacts caused by noise and emissions from Marathon Dig. Holdings' Granbury crypto-mining facility. After federal removal, the U.S. District Court remanded the action back to Hood County state court in March 2025 for lack of federal jurisdiction, where the lawsuit remains pending.\n",
     "documents": [],
     "lawType": "Common Law",
     "secondaryCategory": "",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://earthjustice.org/press/2024/granbury-residents-sue-local-bitcoin-mine-over-health-threatening-noise-pollution",
       "https://www.datacenterdynamics.com/en/news/crypto-firm-mara-sued-over-data-center-noise-and-dead-chickens/"
@@ -5508,9 +5508,9 @@
     ]
   },
   {
-    "id": "cyrusone-llc-v-the-city-of-aurora-illinois",
+    "id": "cyrusone-llc-v-city-of-aurora-no-18-c-272-2019-wl-1112199-n-",
     "shortName": "CyrusOne LLC v. City of Aurora",
-    "citation": "CyrusOne LLC v. The City of Aurora, Illinois",
+    "citation": "CyrusOne LLC v. City of Aurora, No. 18 C 272, 2019 WL 1112199 (N.D. Ill. Mar. 11, 2019).",
     "docket": "1:18-cv-00272",
     "filingDisplay": "January 12, 2018",
     "yearFiled": "2018",
@@ -5523,7 +5523,7 @@
     "category": "Constitutional Law: Supremacy",
     "docketLink": "https://www.courtlistener.com/docket/6967123/cyrusone-llc-v-the-city-of-aurora-illinois/",
     "status": "Closed",
-    "summary": "CyrusOne sued the City of Aurora, Illinois and telecommunications company Scientel Solutions LLC after Aurora approved a permit allowing Scientel to build a 195-foot communications tower near CyrusOne's data center campus (which hosts trading infrastructure for the Chicago Mercantile Exchange). CyrusOne, which had separately obtained a special use permit and variance in 2017 to build its own 350-foot tower for the same campus, alleged the Scientel tower would physically obstruct and interfere with wireless communications reaching CyrusOne's facility from the east and cause frequency congestion, and it sought a preliminary injunction to block Scientel's tower. The district court granted the defendants' motions to dismiss in part in July 2018 and later denied CyrusOne's preliminary injunction motion in March 2019; the parties ultimately settled the dispute through mediation, with the settlement terms undisclosed.\n",
+    "summary": "CyrusOne LLC, a data center operator in Aurora, Illinois, sued the City of Aurora and Scientel Solutions LLC after the city's approval for an adjacent telecommunications tower construction. CyrusOne alleged that the city improperly reconsidered its initial denial and provided an inadequate response to new evidence, challenging the approval under federal telecommunications law. CyrusOne sought declaratory and injunctive relief. In March 2019, the district court dismissed the zoning claim without prejudice and denied CyrusOne's motion for a preliminary injunction. The appeal was voluntarily dismissed, followed by a settlement through the 7th Circuit.\n",
     "documents": [
       {
         "title": "Memorandum Opinion and Order",
@@ -5534,7 +5534,7 @@
     ],
     "lawType": "Constitutional Law",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 2, 2026",
     "media": []
   },
   {
@@ -5653,7 +5653,7 @@
     "category": "Corporate Tax, Securities and Lobbying: Securities",
     "docketLink": "https://www.bloomberglaw.com/product/blaw/document/X1Q6OV28A4O2?criteria_id=021945ba688424a5af1d91a97c813afc&searchGuid=71f632f2-e62d-412f-98b0-ce608c747394&search32=RhybPdsIW3KiPpU6jhsEQw==-jAm1owujjfCVBupiG_2BkmujFebdrpgikeQXk7ZzIfsNku2I9rwympVKzZyxnVJVB353suvAH_QVMhlW8VyHh2BZZsHr9OLlNcuMxOGzlU=",
     "status": "Open",
-    "summary": "",
+    "summary": "Between November 2024 and December 2025, New Era Energy & Digital made statements regarding its progress in obtaining permits for its data center in Texas. In December 2025, Fuzzy Panda Research reported that the company had not submitted the permit applications, causing its stock to fall 6.9%. Later that month, news of a New Mexico Attorney General lawsuit caused the stock to fall 41%. This lawsuit alleged fraudulent well transfers and avoidance of environmental obligations. A class action was filed by investors against New Era Energy, the CEO, and former CFO under federal securities law, arguing materially false and misleading statements/omissions. \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -5763,8 +5763,8 @@
   {
     "id": "eco-tip-west-llc-v-chatham-cnty-north-carolina-26cv000456-18",
     "shortName": "ECO TIP West, LLC v. Chatham Cnty.",
-    "citation": "ECO TIP West, LLC v. Chatham Cnty., North Carolina, 26CV000456-180 (Chatham Cty. Superior Ct., filed April 23, 2026)\n\n",
-    "docket": "",
+    "citation": "ECO TIP West, LLC v. Chatham Cnty., North Carolina, 26CV000456-180 (Chatham Cty. Superior Ct., filed April 23, 2026)",
+    "docket": "26CV000456-180",
     "filingDisplay": "April 23, 2026",
     "yearFiled": "2026",
     "location": "North Carolina",
@@ -5776,11 +5776,11 @@
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "https://portal-nc.tylertech.cloud/app/RegisterOfActions/#/345DA259C911C93620B9FB46A83291DE4F6605D6C90774A765900F2846161A15E59444A1259F5FF88635019542EF942CCC76FEA04DFE252CC065672131974701589A02DD032390028927A64984BB3E56/anon/portalembed\n\n",
     "status": "Open",
-    "summary": "",
+    "summary": "This is a lawsuit filed by the data center developer Eco TIP West against the one-year moratorium imposed by Chatham County, NC. They allege that the county caved to community pressure to adopt a 12-month moratorium that unlawfully impacts their property rights. They are requesting a declaration that this moratorium violates NC general statutes and, if the moratorium is declared valid, they want an exception for their 750MW data center. The plaintiff developer is seeking to recover damages and attorney fees.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.datacenterdynamics.com/en/news/data-center-developer-sues-north-carolina-county-after-it-passes-one-year-moratorium/"
     ]
@@ -6486,7 +6486,7 @@
     "id": "exoticridge-crypto-company-llc-v-hawkins-county-tennessee-2-",
     "shortName": "Exoticridge Crypto Co., LLC v. Hawkins County Tennessee",
     "citation": "ExoticRidge Crypto Company LLC v. Hawkins County, Tennessee, 2:26-cv-00064, (E.D. Tenn., filed March 31, 2026)",
-    "docket": "",
+    "docket": "2:26-cv-00064",
     "filingDisplay": "March 31, 2026",
     "yearFiled": "2026",
     "location": "Tennessee",
@@ -6498,11 +6498,11 @@
     "category": "Constitutional Law: Due Process",
     "docketLink": "https://www.courtlistener.com/docket/73122923/exoticridge-crypto-company-llc-v-hawkins-county-tennessee/",
     "status": "Open",
-    "summary": "",
+    "summary": "The case was filed by a non-profit think-tank on behalf of Exotic Ridge Crypto Company vs Hawkins County. It targets the county's resolution in Sep 2025 that prohibits cryptocurrency mining and data center operations in the county. The site is an 8MW bitcoin mining facility, and the developer claims the site would not cause any burden on public utilities nor would it require additional infrastructure. The developer claims the county's blanket ban is overbroad and treats them like larger projects which require larger grid integration and hence additional infrastructure. Their suit hinges on violations of the plaintiff's equal protection and due process rights under 14th Amendment.\n",
     "documents": [],
     "lawType": "Constitutional Law",
     "secondaryCategory": "Land Use Planning and Zoning: Substantive Planning Decisions",
-    "lastUpdated": "September 14, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.datacenterdynamics.com/en/news/think-tank-sues-tennessee-county-over-data-center-and-crypto-ban-calls-block-unconstitutional/"
     ]
@@ -6914,7 +6914,7 @@
     "category": "Environmental Law: Adequacy of Environmental Review",
     "docketLink": "https://www.doi.gov/oha/interior-board-land-appeals-pending-cases-08202025",
     "status": "Open",
-    "summary": "",
+    "summary": "This is an administrative appeal before the U.S. Department of the Interior's Interior Board of Land Appeals (IBLA). It's related to federal land use and environmental review under the National Environmental Policy Act (NEPA) and the Federal Land Policy and Management Act (FLPMA). On July 26, 2026, Boulder City appealed the Bureau of Land Management's decision to approve construction of \"a facility on BLM-managed land near Boulder City.\" The City claims that the BLM bypassed NEPA requirements and violated FLPMA by omitting local government consultations and public commend periods. On Sep. 1, the IBLA granted a stay of BLM's decision. The BLM subsequently filed a motion on Sep. 21 to set aside its approval and remand the application for further review.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -7021,7 +7021,7 @@
     "category": "Energy Law: RTOs, FERC, DOE",
     "docketLink": "https://elibrary.ferc.gov/eLibrary/search",
     "status": "Closed",
-    "summary": "",
+    "summary": "The Federal Energy Regulatory Commission rejected Commonwealth Edison’s “notice of cancellation” of a transmission security agreement, or TSA, for a 1.8-GW, $20-billion data center PowerHouse Hillwood Holding is developing in Joliet, Illinois. The contract dispute centers on the TSA’s credit support requirements. PowerHouse Hillwood contends it met the agreement’s initial credit requirements via a $1 posting. In declining to take jurisdiction over the dispute, FERC said the courts can work it out just as well as the federal agency. \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -7056,9 +7056,9 @@
     ]
   },
   {
-    "id": "sturgeon-lake-cree-nation-v-alberta",
+    "id": "sturgeon-lake-cree-nation-v-alberta-minister-of-indigenous-r",
     "shortName": "Sturgeon Lake Cree Nation v. Alberta",
-    "citation": "Sturgeon Lake Cree Nation v. Alberta",
+    "citation": "Sturgeon Lake Cree Nation v. Alberta (Minister of Indigenous Relations), 2026 ABKB 569 (Can.).",
     "docket": "2026 ABKB 569 (CanLII)",
     "filingDisplay": "October 7, 2025",
     "yearFiled": "2025",
@@ -7071,11 +7071,11 @@
     "category": "Other",
     "docketLink": "https://www.canlii.org/en/ab/abkb/doc/2026/2026abkb569/2026abkb569.html?resultId=undefined&searchId=2026-08-18T15:13:44:667/9841b085f19f451eb35bfd19eab7a2a2",
     "status": "Closed",
-    "summary": "",
+    "summary": "Sturgeon Lake Cree Nation sought judicial review of Alberta's issuance of a Water Act license permitting the Municipal District of Greenview to divert 6M cubic metres of water from the Smoky River, alleging inadequate consultation regarding potential impacts on its Treaty and Aboriginal rights. The licence was connected to a $70B AI data center and industrial park proposed by O'Leary Digital Limited. The Court of King's Bench dismissed O'Leary Digital's application to strike the judicial review due to contingent interest in the license, but the underlying judicial review is unresolved.\n",
     "documents": [],
     "lawType": "Foreign or N/A",
     "secondaryCategory": "",
-    "lastUpdated": "September 9, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.theenergymix.com/wp-content/uploads/2026/08/Sturgeon-Lake-Cree-Nation-v-Alberta.pdf#:~:text=Court%20of%20King",
       "https://www.cbc.ca/news/canada/edmonton/sturgeon-lake-cree-nation-alberta-wonder-valley-9.7228016",
@@ -7171,7 +7171,7 @@
     "category": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements",
     "docketLink": "https://courtsapp.montcopa.org/psi/v/detail/Case/201481774",
     "status": "Open",
-    "summary": "",
+    "summary": "This is a Pennsylvania land use dispute under the Municipalities Planning Code. On August 12, 2026, Innovation 411 Fee Owner LLC brought the suit against Upper Merion Township, its board of supervisors, and its planning commission. The suit was filed in the Montgomery County Court of Common Pleas. The Plaintiff asked for a court order requiring the Board to grant extensions on the five land development (data center) applications, including a request for a preliminary injunction. He believed he was treated unfairly during the review process. On August 12, the court issued a temporary order which barred the township from ruling on the applications. However, the court vacated that order on August 13, and the Board denied all five applications that evening. The case is still active as of October 2026.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -7274,7 +7274,7 @@
     "category": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements",
     "docketLink": "https://public.lgsonlinesolutions.com/ors.html",
     "status": "Open",
-    "summary": "",
+    "summary": "In May 2026, the city of Red Oak, Texas, rezoned an 830-acre property from agricultural use to planned development for a high-tech industrial park that would include a proposed data center. In September 2026, residents filed a lawsuit in Ellis County against the city, its mayor, and five council members under Texas law and local zoning rules. They argue that city officials unlawfully rezoned the property by failing to comply with mandatory voting, notice, and procedural requirements.  \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -7536,8 +7536,8 @@
   {
     "id": "kanter-v-o-leary-2-26-cv-00664-d-utah-filed-july-15-2026",
     "shortName": "Kanter v. O'Leary",
-    "citation": "Kanter v. O’Leary, 2:26-cv-00664 (D. Utah filed July 15, 2026)",
-    "docket": "Kanter v. O'Leary",
+    "citation": "Kanter v. O'Leary, 2:26-cv-00664 (D. Utah filed July 15, 2026)",
+    "docket": "2:26-cv-00664 ",
     "filingDisplay": "July 15, 2026",
     "yearFiled": "2026",
     "location": "Utah",
@@ -7549,11 +7549,11 @@
     "category": "Common Law: Torts",
     "docketLink": "https://www.courtlistener.com/docket/73622608/kanter-v-oleary/",
     "status": "Open",
-    "summary": "",
+    "summary": "In July 2026, non-profit founders Joshua Kanter and Gabrielle Finlayson, along with their organizations (Alliance for a Better Utah and Elevate Strategies), filed a federal defamation lawsuit in the U.S. District Court for the District of Utah alleging defamation and tortious interference against developer Kevin O'Leary and associated entities. The complaint claimed O'Leary repeatedly asserted the plaintiffs were secretly operating as agents for the Chinese government to oppose his proposed 40,000-acre Stratos AI data center. The defendants filed motions to dismiss in September 2026, and the litigation remains pending.\n",
     "documents": [],
     "lawType": "Common Law",
     "secondaryCategory": "",
-    "lastUpdated": "September 10, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.politico.com/news/2026/07/15/fox-news-kevin-oleary-sued-over-china-claims-against-data-center-critics-01000239"
     ]
@@ -7674,7 +7674,7 @@
     "category": "Energy Law: State PUCs",
     "docketLink": "https://starw1.ncuc.gov/NCUC/page/docket-docs/PSC/DocketDetails.aspx?DocketId=a50b3305-2cc1-4247-a42a-88430d44c749",
     "status": "Open",
-    "summary": "",
+    "summary": "The North Carolina Utilities Commission denied Duke Energy’s request to build a $584 million natural gas turbine near Hamlet, saying the utility has not shown that the project is needed or adequately explained how customers would be protected from its costs. The decision blocks the proposed expansion of Duke Energy’s Sherwood H. Smith Energy Complex for now. Duke Energy can reapply, but the Commission said it must provide more evidence about its forecast for electricity demand, the project’s costs, and whether other options could meet that demand more affordably. \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -7826,7 +7826,7 @@
     "category": "Energy Law: State PUCs",
     "docketLink": "https://edocket.azcc.gov/search/docket-search/item-detail/29551",
     "status": "Open",
-    "summary": "",
+    "summary": "The Arizona Corporation Commission is a five-member elected body with commissioners that set the price of things like water and electricity. Arizona Public Service (APS), the state’s largest utility, is currently asking the Arizona Corporation Commission for a rate increase of about 14%. The average APS bill rose by nearly 20% from 2020-2024, which has been increasingly difficult for Arizona residents to pay. The Arizona Corporation Commission will likely decide the APS rate case in December. \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -7887,9 +7887,9 @@
     "media": []
   },
   {
-    "id": "kentucky-industrial-alliance-llc-v-city-of-cave-city-the-cav",
+    "id": "ky-indus-all-llc-v-city-of-cave-city-no-26-ci-00500-ky-cir-c",
     "shortName": "Kentucky Industrial Alliance, LLC v. City of Cave City, the Cave City Council and the Joint City-County Planning Commission",
-    "citation": "Kentucky Industrial Alliance, LLC v. City of Cave City, the Cave City Council and the Joint City-County Planning Commission",
+    "citation": "Ky. Indus. All., LLC v. City of Cave City, No. 26-CI-00500 (Ky. Cir. Ct. Barren Cnty. filed June 30, 2026).   ",
     "docket": "26-CI-00500",
     "filingDisplay": "June 30, 2026",
     "yearFiled": "2026",
@@ -7902,11 +7902,11 @@
     "category": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements",
     "docketLink": "https://kcoj.kycourts.net/CourtNet/Search/Index",
     "status": "Open",
-    "summary": " In a second, related lawsuit, Kentucky Industrial Alliance (KIA) asked the Barren County Circuit Court to void Cave City's September 2024 annexation (Ordinance 24-9-9C) of the approximately 245-acre former Branstetter property where KIA's data center project is planned — arguing that if the annexation is invalid, the property would fall outside city jurisdiction and the city's data center moratorium (challenged in the companion case above) would not apply to it. KIA's complaint centers on a roughly 0.09-acre parcel containing the historic Shaw Cemetery within the annexed tract, alleging that Branstetter Family Holdings did not actually own the cemetery parcel (whose title traces to a 1902 deed) when it signed consent to the annexation, and that KIA — not Branstetter — was declared the cemetery's rightful successor-in-title by a December 2024 default judgment in unrelated litigation; KIA contends the entire annexation ordinance must be invalidated, rather than just the cemetery parcel excised from it, because the city intended to annex one unified site. This case has been consolidated with KIA's earlier moratorium challenge, with the annexation issue proceeding first since it could resolve the city's jurisdiction over the property entirely.\n",
+    "summary": "     This is the second lawsuit filed by the Kentucky Industrial Alliance (KIA) against Cave City, KY, in reference to a proposed data center development. This suit seeks to invalidate the city’s 2024 annexation of the property where the project is planned based on the presence of a cemetery, with an allegedly separate chain of title from the remaining land, within the bounds of the annexed area. The company is asking Barren Circuit Court to declare the annexation Ordinance 24-9-9C void in its entirety. Attorneys for both parties agreed in August 2026 to consolidate this case with another with the same parties challenging Cave City's 12-month data center moratorium, with a ruling on the annexation case to precede a ruling on the moratorium claims. The case remains pending as of November 2026.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://glasgownews1.com/2026/07/07/second-lawsuit-seeks-to-void-cave-city-annexation-tied-to-proposed-data-center/"
     ]
@@ -7950,11 +7950,11 @@
     "category": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements",
     "docketLink": "",
     "status": "Open",
-    "summary": "",
+    "summary": "A Birmingham resident sued to cancel $3.234B in tax abatements for a $36Billion data center planned for Oxmoor Corporate Park. It would use 300MW of power and during the abatement period would pay $2.6 billion to the city. The lawsuit alleges that the board did not meet at Birmingham city hall as required by state law and did not give enough public notice.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.govtech.com/artificial-intelligence/birmingham-ala-resident-sues-over-data-center-tax-abatements"
     ]
@@ -8055,11 +8055,11 @@
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "",
     "status": "Open",
-    "summary": "",
+    "summary": "The case is about an area zoned as a planned mixed-use district and construction of a data center. Plaintiffs are seeking to shut down a data center 900 ft from their home. Defendants have requested the court to assess plaintiffs’ capacity to provide a bond under Alabama Civil Procedure 65(c). Defendants claim that the halting of work is going to cost them 500K loss/every day. Since plaintiffs cannot post a bond, defendants are asking not to have any further hearing.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "Information/Records Requests and Elections",
-    "lastUpdated": "September 11, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://abc3340.com/news/local/alabama-jefferson-county-birmingham-data-center-lawsuit-set-for-march-2027-trial",
       "https://www.wbhm.org/local-news/2026-08-14/judge-hits-pause-on-hearings-in-lawsuit-challenging-oxmoor-valley-data-center"
@@ -8522,7 +8522,7 @@
     "category": "Corporate Tax, Securities and Lobbying: Securities",
     "docketLink": "https://www.law360.com/cases/6a91bcb6132c4f3fe6581517/dockets",
     "status": "Open",
-    "summary": "",
+    "summary": "On August 28, 2026, Plaintiff Gustavo Olmeta individually and on behalf of all other persons similarly situated filed a lawsuit against Hyliion Holdings Corp., CEO Thomas Healy, and CFO Jon Panzer. The case was filed in the District Court for the Western District of Texas Austin Division. This is a federal securities class actiom on behalf of all investors who purchased or otherwise acquired Hyliion common stock between May 12, 2026 to June 23, 2026, and the plaintiffs sought to recover damages caused by Defendant's violations of the federal securities law. The claims arise under the Securities Exchange Act of 1934. The complaint claims the defendants made misleading statements or omissions about Hyliion's announced data center partnershipp with VFG Holdings and its commercial pipeline. Besides damages, the plaintiff asks for class certification, interest, attorney's and expert fees, and a jury trial. Up until Oct. 8, the case  is still open, the defendants have accepted services, and their deadline to respond is postponed until a lead plaintiff is appointed. No ruling ahs been made on the claims.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -8661,9 +8661,9 @@
     "media": []
   },
   {
-    "id": "independence-guard-alliance-llc-v-city-of-independence",
+    "id": "independence-guard-all-llc-v-city-of-independence-no-2616-cv",
     "shortName": "Independence Guard Alliance, LLC v. City of Independence",
-    "citation": "Independence Guard Alliance, LLC v. City of Independence",
+    "citation": "Independence Guard All., LLC v. City of Independence, No. 2616-CV27724 (Mo. Cir. Ct., Jackson Cnty. filed Aug. 12, 2026).",
     "docket": "2616-CV27724",
     "filingDisplay": "August 12, 2026",
     "yearFiled": "2026",
@@ -8676,11 +8676,11 @@
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "https://www.courts.mo.gov/casenet/cases/newHeader.do?inputVO.caseNumber=2616-CV27724&inputVO.courtId=CT16#docket",
     "status": "Open",
-    "summary": "",
+    "summary": "Independence Guard Alliance, LLC, and four individual residents sued the City of Independence, Missouri ADC Holdings, LLC, and Independence Power Partners, LP over municipal approvals for a proposed data center. Plantiffs challenged the rezoning and compliance with the Missouri Sunshine Law, seeking to stop the project, and the case remained pending as of November 2026.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements\n",
-    "lastUpdated": "September 9, 2026",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.kansascity.com/news/local/article316883403.html?utm_source=tkcgroup&utm_medium=editorial_referral&utm_campaign=independence-residents-sue-to-block-150b-ai-data-center",
       "https://tkcgroup.co/insights/independence-residents-sue-to-block-150b-ai-data-center"
@@ -8735,9 +8735,9 @@
     "media": []
   },
   {
-    "id": "state-of-california-v-wright",
+    "id": "state-of-california-v-wright-no-3-26-cv-01417-n-d-cal-filed-",
     "shortName": "State of California v. Wright",
-    "citation": "State of California v. Wright",
+    "citation": "State of California v. Wright, No. 3:26-cv-01417 (N.D. Cal. filed Feb. 18, 2026).",
     "docket": "3:26-cv-01417",
     "filingDisplay": "February 18, 2026",
     "yearFiled": "2026",
@@ -8750,11 +8750,11 @@
     "category": "Constitutional Law: Separation of Powers",
     "docketLink": "https://www.courtlistener.com/docket/72294336/state-of-california-v-wright/",
     "status": "Open",
-    "summary": "California and twelve other states (along with California's Governor's Office of Business and Economic Development) sued U.S. Secretary of Energy Chris Wright, the Department of Energy, and the Office of Management and Budget, alleging the administration unlawfully terminated federal funding for energy and infrastructure programs established under the Infrastructure Investment and Jobs Act and Inflation Reduction Act — including roughly $1.2 billion in funding for California's ARCHES clean-hydrogen hub and funding for Washington's Pacific Northwest Hydrogen Hub. Plaintiffs allege the terminations, based on a May 2025 DOE policy memorandum, exceeded executive authority, violated the constitutional separation of powers by overriding congressionally appropriated funds, and were arbitrary and capricious in violation of the Administrative Procedure Act; they seek declaratory and injunctive relief restoring the funding.\n",
+    "summary": "The State of California and 12 other states sued the Department of Energy, the Office of Management and Budget, and federal officials over the terminated and withheld energy and infrastructure funding. Plantiffs alleged that the grant termination violated the Administrative Procedure Act and separation-of-power and sought declaratory and injunctive relief. On 7/2/2026, the district court denied defendants' motion to dismiss for lack of jurisdiction.\n",
     "documents": [],
     "lawType": "Constitutional Law",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 2, 2026",
     "media": [
       "https://www.atg.wa.gov/news/news-releases/wa-sues-federal-agencies-illegally-axing-key-clean-energy-programs",
       "https://www.tricitiesbusinessnews.com/articles/wa-sues-feds-for-pulling-funding-for-hydrogen-hub-wsu"
