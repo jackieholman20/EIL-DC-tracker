@@ -249,6 +249,10 @@
   .prose .person p{margin:0;font-size:15px;line-height:1.55;}
   .prose .person .person-name{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--ink);margin-bottom:4px;}
   @media (max-width:640px){ .prose .people{grid-template-columns:1fr;} }
+  .prose .ra-intro{margin:26px 0 10px;}
+  .prose .ra-list{list-style:none;padding:0;margin:0 0 6px;columns:2 240px;column-gap:32px;}
+  .prose .ra-list li{font-size:15px;line-height:1.5;color:var(--ink-soft);margin:0 0 7px;break-inside:avoid;}
+  .prose .ra-list .ra-name{color:var(--ink);font-weight:500;}
 
   /* Footer */
   .site-footer{border-top:1px solid var(--rule);background:var(--surface);margin-top:20px;}
@@ -385,9 +389,34 @@
           </div>
           <div class="person">
             <p class="person-name">Jackie Holman</p>
-            <p>Northwestern University, Class of 2027</p>
+            <p>Bachelor of Arts and Sciences<br>Northwestern University, Class of 2027</p>
           </div>
         </div>
+
+        <p class="ra-intro">The following research assistants have also contributed to the tracker:</p>
+        <ul class="ra-list">
+          <li><span class="ra-name">Elizabeth Tzimopoulos Conway</span>, JD 2027</li>
+          <li><span class="ra-name">Therese Davis Brown</span>, MSL December 2026</li>
+          <li><span class="ra-name">Sarah Dean</span>, MSL 2026</li>
+          <li><span class="ra-name">Lauren Enge</span>, JD 2028</li>
+          <li><span class="ra-name">Arshad Firoz</span>, MSL 2029</li>
+          <li><span class="ra-name">Zhiyun Guo</span>, MSL 2027</li>
+          <li><span class="ra-name">Maya Hammond</span>, MSL part-time</li>
+          <li><span class="ra-name">Melony Isaac</span>, MSL 2028</li>
+          <li><span class="ra-name">Maha Kalota</span>, JD 2027</li>
+          <li><span class="ra-name">Justin Lai</span>, JD 2027</li>
+          <li><span class="ra-name">Stephanie Mao</span>, JD 2026</li>
+          <li><span class="ra-name">Christopher Marquez</span>, JD 2026</li>
+          <li><span class="ra-name">Tiffany Marr</span>, MSL part-time</li>
+          <li><span class="ra-name">Baylar Ratzan</span>, JD 2028</li>
+          <li><span class="ra-name">Gabrielle Anna Rivera</span>, JD 2028</li>
+          <li><span class="ra-name">Daniela Santos Alkimim</span>, LLM 2027</li>
+          <li><span class="ra-name">Danyu Shi</span>, JD 2027</li>
+          <li><span class="ra-name">Harold T. Shi</span>, JD 2028</li>
+          <li><span class="ra-name">Aman Siddiqui</span>, JD 2028</li>
+          <li><span class="ra-name">Yude Wu</span>, MSL 2027</li>
+          <li><span class="ra-name">Xiaofeng (Xandra) Zhu</span>, MSL part-time</li>
+        </ul>
 
         <h2>Disclaimer</h2>
         <p>The tracker is provided for informational and research purposes only. It does not constitute legal advice, and it does not reflect the views of Northwestern University or Northwestern Pritzker School of Law. Case information is drawn from public records and secondary sources and may contain errors or omissions. Users should consult the underlying filings and dockets before relying on any information here.</p>
@@ -409,6 +438,7 @@ let CASES = [];
 async function init(){
 const res = await fetch('cases_data.json');
 CASES = await res.json();
+
 
 /* ---------- Facets ---------- */
 const FACETS = [
@@ -951,7 +981,10 @@ document.querySelectorAll("[data-go]").forEach(a=>a.addEventListener("click",e=>
 /* ---------- Suggested citation: fill in the page URL and today's date ---------- */
 function renderCitation(){
   const urlEl=document.querySelector('[data-cite="url"]'), dateEl=document.querySelector('[data-cite="date"]');
-  if(urlEl && /^https?:$/.test(location.protocol)) urlEl.textContent=location.origin+location.pathname;
+  // URL fill-in turned off (Nov 2026): the citation shows the placeholder until the site has its permanent address.
+  // To fill in the page's own address instead, set CITE_PAGE_URL to true.
+  const CITE_PAGE_URL=false;
+  if(CITE_PAGE_URL && urlEl && /^https?:$/.test(location.protocol)) urlEl.textContent=location.origin+location.pathname;
   if(dateEl) dateEl.textContent=new Date().toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});
 }
 
