@@ -369,7 +369,7 @@
     "category": "Environmental Law: Adequacy of Environmental Review",
     "docketLink": "https://www.courtlistener.com/docket/68113098/semiconductor-equipment-and-materials-internationa-v-epa/",
     "status": "Closed",
-    "summary": "Semiconductor Equipment and Materials International, an association representing companies in the semiconductor industry, sued the U.S. Environmental Protection Agency in the D.C. Circuit, challenging a final rule restricting the use of hydrofluorocarbons. Semiconductor Equipment and Materials International sued under the Clean Air Act and the American Innovation and Manufacturing Act. EPA reconsidered and extended the compliance timeline for hydrofluorocarbons in industrial chillers while the litigation was pending. In June 2026, the D.C. Circuit dismissed the lawsuit. \n",
+    "summary": "Semiconductor Equipment and Materials International, an association representing companies in the semiconductor industry which are a critical component of data center supply chains, sued the U.S. Environmental Protection Agency in the D.C. Circuit, challenging a final rule restricting the use of hydrofluorocarbons. Semiconductor Equipment and Materials International sued under the Clean Air Act and the American Innovation and Manufacturing Act. EPA reconsidered and extended the compliance timeline for hydrofluorocarbons in industrial chillers while the litigation was pending. In June 2026, the D.C. Circuit dismissed the lawsuit. \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -495,13 +495,14 @@
     "category": "Other",
     "docketLink": "",
     "status": "Closed",
-    "summary": "",
+    "summary": "The plaintiffs challenged environmental permits granted to Google's Cerillos data center in Chile. The court ultimately invalidated the environmental review over deficient evaluation of impacts to the Santiago aquifer and halted the project in 2024. Google redesigned the project and is currently seeking to develop it.\n",
     "documents": [],
     "lawType": "Foreign or N/A",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 11, 2026",
     "media": [
-      "https://www.climatecasechart.com/document/municipality-of-cerrillos-google-data-center-v-evaluation-commission-of-the-metropolitan-region_7d3a"
+      "https://www.climatecasechart.com/document/municipality-of-cerrillos-google-data-center-v-evaluation-commission-of-the-metropolitan-region_7d3a",
+      "https://www.bnamericas.com/en/news/google-revives-us200mn-cerrillos-data-center-project-in-chile"
     ]
   },
   {
@@ -709,7 +710,7 @@
     "category": "Energy Law: State PUCs",
     "docketLink": "https://interchange.puc.texas.gov/search/filings/?UtilityType=E&ControlNumber=59029&ItemMatch=Equal&DocumentType=ALL&SortOrder=Ascending",
     "status": "Open",
-    "summary": "The Texas PUCT approved 400 miles of 746 kv transmission lines near the Permian Basin. Rural landowners, renewable energy opponents, and several state lawmakers have opposed the project. \n",
+    "summary": "The Texas PUCT approved 400 miles of 746 kv transmission lines near the Permian Basin. Rural landowners, renewable energy opponents, and several state lawmakers have opposed the project. The project is meant to address congestion, industrial, oil and gas and data center demand.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -759,7 +760,7 @@
     "category": "Environmental Law: Adequacy of Environmental Review",
     "docketLink": "https://publicaccess.courts.state.mn.us/CaseSearch",
     "status": "Closed",
-    "summary": "The Minnesota Center for Environmental Advocacy filed lawsuits against local municipal bodies and private developers to challenge how environmental reviews were conducted under state law. These actions argued that the cities failed to properly study and disclose potential environmental impacts, such as perceived heavy strains on local resources, tied to large-scale commercial development proposals. The case concluded because the underlying project did not move forward.\n",
+    "summary": "The Minnesota Center for Environmental Advocacy filed lawsuits against local municipal bodies and private developers to challenge how environmental reviews were conducted under state law. These actions argued that the cities failed to properly study and disclose potential environmental impacts, such as perceived heavy strains on local resources, tied to large-scale commercial development proposals. The case concluded because the underlying data center project did not move forward.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -1721,7 +1722,7 @@
   },
   {
     "id": "mainova-webhouse-ref-7-k-3996-23-f",
-    "shortName": "Mainova WebHouse, Ref. 7 K 3996/23.F",
+    "shortName": "Mainova Webhouse",
     "citation": "Mainova WebHouse, Ref. 7 K 3996/23.F",
     "docket": "",
     "filingDisplay": "",
@@ -1734,8 +1735,8 @@
     "corporateEntities": "",
     "category": "Other",
     "docketLink": "",
-    "status": "Open",
-    "summary": "",
+    "status": "Closed",
+    "summary": "On June 9, 2025 the  Frankfurt Administrative Court ruled that Mainova Webhouse cannot build a new data center campus in Seckbach, Germany, due to its ties to the city of Frankfurt. Mainova Webhouse's parent company is Frankfurt-based energy supplier Mainova. The lawsuit was filed by a competitor data center developer.\n",
     "documents": [],
     "lawType": "Foreign or N/A",
     "secondaryCategory": "",
@@ -2740,7 +2741,7 @@
     "category": "Common Law: Property",
     "docketLink": "https://www.lpa-homes.org/LPA_Public_Inquiries/",
     "status": "Open",
-    "summary": "The plaintiff data center developer is seeking to compel Olyphant Borough, PA to forgo public hearings because data centers are not enumerated in the borough's zoning code. \n",
+    "summary": "The plaintiff data center developer is seeking to compel Olyphant Borough, PA to forgo public hearings and  to issue them a zoning permit. A previous plan to develop warehouses on the site predated the Borough's more recent conditional zoning code for data centers and the developer argues that makes them exempt from the new requirements.\n",
     "documents": [],
     "lawType": "Common Law",
     "secondaryCategory": "",
@@ -2829,24 +2830,24 @@
     "shortName": "Friends of the Irish Environment v. Comm’n for Regulation of Utilities",
     "citation": "Friends of the Irish Environment, Friends of the Earth Ireland, and ClientEarth v. Commission for Regulation of Utilities",
     "docket": "",
-    "filingDisplay": "April 1, 2025",
-    "yearFiled": "2025",
+    "filingDisplay": "April 27, 2026",
+    "yearFiled": "2026",
     "location": "Ireland",
     "forum": "High Court of Ireland",
     "forumType": "Foreign",
-    "caseLevel": "Trial",
+    "caseLevel": "Special",
     "developerPlaintiff": "No",
     "corporateEntities": "",
     "category": "Other",
     "docketLink": "",
-    "status": "",
-    "summary": "",
+    "status": "Open",
+    "summary": "The plaintiffs are three environmental organizations, friends of the Irish Environment, Friends of the Earth Ireland and ClientEarth who are challenging the Commission for the regulation of Utilities' (CRU) policy on Large Energy Users Connection which was issued in Dec. of 2025. The challenge is based on potential violations to Ireland's legal obligations to reduce greenhouse gas emissions due to the policies allowance for temporary fossil fuel generation and back-up generation emissions. The case is ongoing as of December 2026.\n",
     "documents": [],
     "lawType": "Foreign or N/A",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 11, 2026",
     "media": [
-      "https://www.climatecasechart.com/document/friends-of-the-irish-environment-friends-of-the-earth-ireland-and-clientearth-v-commission-for-regulation-of-utilities-cru_0fbc"
+      "https://www.clientearth.org/latest/press-office/irish-energy-regulator-sued-over-latest-data-centre-decision-amidst-climate-and-energy-concerns/"
     ]
   },
   {
@@ -2865,7 +2866,7 @@
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "https://court.martinclerk.com/CourtCase.aspx/Details/1386809?digest=WgkSrvDysxYG4vTBVW4pSA",
     "status": "Closed",
-    "summary": "Greater Indiantown Community Alliance, Inc. (“GICA”), and four individual residents from Martin County, Florida filed suit against the Village of Indiantown and Florida Power & Light Company in the Nineteenth Judicial Circuit Court of Florida on May 25, 2026, alleging that the Village’s approval of the Tesoro Groves Planned Unit Development was illegal spot zoning and created an illegal enclave in violation of Florida Statute §163.3215. The plaintiffs sought a declaratory judgment as to the legality of the annexation and rezoning and a permanent injunction against the use of the land parcel for industrial purposes. The case was voluntarily dismissed with prejudice on July 2, 2026.\n",
+    "summary": "Greater Indiantown Community Alliance, Inc. (“GICA”), and four individual residents from Martin County, Florida filed suit against the Village of Indiantown and Florida Power & Light Company in the Nineteenth Judicial Circuit Court of Florida on May 25, 2026, alleging that the Village’s approval of the Tesoro Groves Planned Unit Development was illegal spot zoning and created an illegal enclave in violation of Florida Statute §163.3215. The plaintiffs sought a declaratory judgment as to the legality of the annexation and rezoning and a permanent injunction against the use of the land parcel for industrial purposes including data centers. The case was voluntarily dismissed with prejudice on July 2, 2026.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -3238,11 +3239,11 @@
     "category": "Other",
     "docketLink": "",
     "status": "Open",
-    "summary": "",
+    "summary": "This case concerns Herbata Ltd's plans for the six data centre campus for a site next to the M7 motorway and business park at Naas, Co Kildare in Ireland. The Kildare County Council approved the project in August, 202. Environmental filed an appeal against the decision arguing it would \"dramatically increase electricity demand based on fossil fuels and undermine Ireland’s climate commitments.\"\n",
     "documents": [],
     "lawType": "Foreign or N/A",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 11, 2026",
     "media": [
       "https://www.climatecasechart.com/document/friends-of-the-irish-environment-v-an-coimisiun-pleanala-herbata-data-centre_2e27"
     ]
@@ -4037,7 +4038,7 @@
     "category": "Environmental Law: Adequacy of Environmental Review",
     "docketLink": "iapps.courts.state.ny.us/webcivil/FCASCaseInfo?parm=CaseInfo&index=0p7OiL5aPjtlv87mSTYYUg%3D%3D&county=97gFkncQX6RS3WlU0uJ_PLUS_HA%3D%3D&motion=M&docs=&adate=04/04/2011&civilCaseId=xOQehzf3SpEivpghvaxXkw%3D%3D",
     "status": "Closed",
-    "summary": "Petitioner Mary Ann Rizzo challenged approvals granted for a Verizon project in the Town of Somerset under CPLR Article 78 and the State Environmental Quality Review Act. She argued that local agencies improperly approved the project without requiring a full environmental impact statement. The court rejected her claims and dismissed the petition.\n",
+    "summary": "Petitioner Mary Ann Rizzo challenged approvals granted for a Verizon telecommunications project in the Town of Somerset under CPLR Article 78 and the State Environmental Quality Review Act. She argued that local agencies improperly approved the project without requiring a full environmental impact statement. The court rejected her claims and dismissed the petition. This was an early case challenging environmental review for larger telecommunications and data center projects. \n",
     "documents": [
       {
         "title": "Opinion",
@@ -4574,7 +4575,7 @@
     "category": "Constitutional Law: Due Process",
     "docketLink": "https://law.justia.com/cases/new-jersey/supreme-court/1986/103-n-j-564-1.html",
     "status": "Closed",
-    "summary": "Plaintiffs in this case are Mack Paramus Co. and affiliated Mack partnerships and corporations. Plaitiffs challenged the Borough of Paramus' Sunday closing ordinance in an action in lieu of prerogative writs. Intervenor Excelsior Panbro Companies, Inc. brought a parallel challenge to Midland Park's ordinance. The Law division invalidated the ordinances as preempted by state law, and the Appellate Division affirmed. In July 1986, the Supreme Court of New Jersey held that the legislature's adoption L. 1979, c. 178 did not preempt or supersede local Sunday closing regulations. On remand, the Law division addressed the Plaintiffs' constitutional challenges. The case is closed.\n",
+    "summary": "This case is connected to another case Mack Paramus Co. v. Mayor & Council of Paramus, 549 A.2d 474 (N.J. Super. Ct. Law Div. 1988) which was an early case on state regulation of commercial computer activities .Plaintiffs in this case are Mack Paramus Co. and affiliated Mack partnerships and corporations. Plaitiffs challenged the Borough of Paramus' Sunday closing ordinance in an action in lieu of prerogative writs. Intervenor Excelsior Panbro Companies, Inc. brought a parallel challenge to Midland Park's ordinance. The Law division invalidated the ordinances as preempted by state law, and the Appellate Division affirmed. In July 1986, the Supreme Court of New Jersey held that the legislature's adoption L. 1979, c. 178 did not preempt or supersede local Sunday closing regulations. On remand, the Law division addressed the Plaintiffs' constitutional challenges. The case is closed.\n",
     "documents": [
       {
         "title": "Opinion",
@@ -4816,7 +4817,7 @@
     "category": "Environmental Law: Adequacy of Environmental Review",
     "docketLink": "https://kiosk-cacontracosta.tylertech.cloud/Portal/Home/Dashboard/29",
     "status": "Closed",
-    "summary": "The suit was initiated by the Center for Biological Diversity against the City of Pittsburg and the City Council of the City of Pittsburg. The case invokes environmental and administrative laws, including the California Environmental Quality Act (CEQA). Through a verified petition for writ of mandate and a complaint for declaratory and injunctive relief, the petitioner sought court intervention regarding an injunction. The matter reached a final decision after the parties filed a joint ex parte application for a stay pending settlement in December 2025, ultimately concluding with the entire action being dismissed with prejudice on February 26, 2026, followed by a formal notice of entry of dismissal on March 6, 2026.\n",
+    "summary": "The suit was initiated by the Center for Biological Diversity against the City of Pittsburg and the City Council of the City of Pittsburg. The case invokes environmental and administrative laws, including the California Environmental Quality Act (CEQA). Through a verified petition for writ of mandate and a complaint for declaratory and injunctive relief, the petitioner sought court intervention regarding an injunction. The matter reached a final decision after the parties filed a joint ex parte application for a stay pending settlement in December 2025, ultimately concluding with the entire action being dismissed with prejudice on February 26, 2026, followed by a formal notice of entry of dismissal on March 6, 2026. The case was ultimately settled with requirements that the underlying data center project include rooftop solar, electric vehicle infrastructure and a host of other environmental protection measures.\n",
     "documents": [
       {
         "title": "Petition",
@@ -4833,12 +4834,12 @@
     ]
   },
   {
-    "id": "rd-michigan-property-owner-i-llc-et-al-vs-saline-township",
+    "id": "rd-michigan-property-owner-i-llc-et-al-vs-saline-township-no",
     "shortName": "RD Michigan Property Owner I, LLC v. Saline Twp.",
-    "citation": "RD Michigan Property Owner I, LLC et al vs. Saline Township",
+    "citation": "RD Michigan Property Owner I, LLC et al vs. Saline Township, No. 380388 (Mich. Ct. App. April 21, 2026)",
     "docket": "380388",
-    "filingDisplay": "",
-    "yearFiled": null,
+    "filingDisplay": "April 21, 2026",
+    "yearFiled": "2026",
     "location": "Michigan",
     "forum": "Michigan Court of Appeals",
     "forumType": "State",
@@ -4848,12 +4849,14 @@
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "https://www.courts.michigan.gov/c/courts/coa/case/380388",
     "status": "Closed",
-    "summary": "",
+    "summary": "The developer Related Digital and the site's landowners sued Saline Township after the township board voted 4-1 to deny a conditional rezoning for the data center. Their legal theory was exclusionary zoning under Michigan law, meaning that the township had unreasonably barred a legitimate land use. The township settled, and the court entered a consent judgment on October 15, 2025, that allows the project to proceed. Under the settlement, the township receives about $14 million in community benefits. The developer also agreed to limit water use and noise. A local resident, Kathryn Haushalter, later tried to intervene in the closed case, arguing that the township violated the Open Meetings Act by not voting in public to settle. She also argued that the consent judgment authorized a type of conditional rezoning that the township's own ordinance forbids. The court rejected the open-meetings claim, noting that there was a public comment period and a public motion to approve the judgment, and it denied her motion to intervene as untimely. On April 28, 2026, the Court of Appeals dismissed her appeal for lack of jurisdiction. The Michigan Supreme Court also denied her appeal on Nov. 6, 2026.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "Information/Records Requests and Elections",
-    "lastUpdated": "",
-    "media": []
+    "lastUpdated": "December 11, 2026",
+    "media": [
+      "https://thesalinepost.com/g/saline-mi/n/399174/mlive-saline-township-reaffirms-tax-break-43-billion-openai-oracle-data-center"
+    ]
   },
   {
     "id": "quantum-md-llc-v-fitzwater-no-c-10-cv-26-000874-md-cir-ct-fi",
@@ -5040,7 +5043,7 @@
     "location": "Ireland",
     "forum": "High Court of Ireland",
     "forumType": "Foreign",
-    "caseLevel": "Trial",
+    "caseLevel": "Special",
     "developerPlaintiff": "No",
     "corporateEntities": "Ennis Data Center",
     "category": "Other",
@@ -5057,8 +5060,10 @@
     ],
     "lawType": "Foreign or N/A",
     "secondaryCategory": "",
-    "lastUpdated": "",
-    "media": []
+    "lastUpdated": "December 11, 2026",
+    "media": [
+      "https://www.irishlegal.com/articles/supreme-court-leave-to-appeal-refused-in-data-centre-planning-permission-challenge"
+    ]
   },
   {
     "id": "xockets-inc-v-nvidia-corp-no-6-24-cv-00453-w-d-tex-filed-sep",
@@ -5260,7 +5265,7 @@
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "",
     "status": "Closed",
-    "summary": "Nebius Inc. dropped the lawsuit voluntarily against the county which it had started due to confusion surrounding special exception request for power infrastructure\n",
+    "summary": "Nebius Inc. filed suit against the Birmingham Zoning Board after two votes against their special exemption requests for two substations. Nebius voluntarily dismissed the suit shortly after.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -5722,14 +5727,15 @@
     "corporateEntities": "",
     "category": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements",
     "docketLink": "https://www.oscn.net/dockets/GetCaseInformation.aspx?db=tulsa&number=CV-2026-439",
-    "status": "Closed",
-    "summary": "Plaintiffs are challenging a zoning decision by the City of Sand Springs who challenged the standing of plaintiffs. The court ultimately dismissed all claims without prejudice.\n",
+    "status": "Open",
+    "summary": "Plaintiffs, a community local community group, challenged a rezoning decision by the City of Sand Springs  that was granted for a Google sponsored data center called Project Spring. The City responded by challenged the standing of plaintiffs. The court ultimately dismissed all claims without prejudice. The plaintiff filed an amended complaint on September 8, 2026.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "Land Use Planning and Zoning: Procedural, Public Meeting, and Notice Requirements\n",
     "lastUpdated": "September 30, 2026",
     "media": [
-      "https://osagenews.org/a-proposed-data-center-in-sand-springs-hinges-on-the-osage-minerals-council/"
+      "https://osagenews.org/a-proposed-data-center-in-sand-springs-hinges-on-the-osage-minerals-council/",
+      "https://okenergytoday.com/2026/10/ag-seeks-to-be-involved-in-citizens-group-lawsuit-against-sand-springs-data-center/#:~:text=%E2%80%9CThis%20project%20has%20kept%20moving%20like%20the"
     ]
   },
   {
@@ -5797,12 +5803,12 @@
     "corporateEntities": "",
     "category": "Other",
     "docketLink": "",
-    "status": "Open",
-    "summary": "",
+    "status": "Closed",
+    "summary": "The plaintiffs, Global Action Plan dead Foxglove challenged Deputy Prime Minister's decision to overrule a local council and grant approval for a 90 MW data center. In January 2026 the government agreed to quash the decision. \n",
     "documents": [],
     "lawType": "Foreign or N/A",
     "secondaryCategory": "",
-    "lastUpdated": "",
+    "lastUpdated": "December 11, 2026",
     "media": [
       "https://www.bbc.com/news/articles/cgl88wezkzpo",
       "https://www.datacenterdynamics.com/en/news/planning-permission-for-buckinghamshire-data-center-likely-to-be-quashed-after-uk-government-admits-serious-logical-error/"
@@ -6001,7 +6007,7 @@
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "https://eapps.courts.state.va.us/cav-public",
     "status": "Closed",
-    "summary": "William Caparoula and other neighbors (“Neighbors”) filed suit against the Board of County Supervisors of Prince William County and Stanley Martin Holmes, LLC (“Stanley”) in Prince William County Circuit Court on December 23, 2023. Stanley owned a parcel of land that they wanted to rezone from Planned Mixed Residential to M-2 (light industrial). The Board held three public hearings and the majority of the citizens that attended were opposed to the rezoning. The Board approved the rezoning. The neighbors claimed that the Board’s approval of the Ordinance was “arbitrary and capricious” and sought to overturn the Board’s approval. The Board and Stanley filed demurrers and the case was dismissed on June 6, 2024. On July 8, 2024, the neighbors appealed and on September 16, 2025, the appellate court affirmed.\n",
+    "summary": "William Caparoula and other neighbors (“Neighbors”) filed suit against the Board of County Supervisors of Prince William County and Stanley Martin Holmes, LLC (“Stanley”) in Prince William County Circuit Court on December 23, 2023. Stanley owned a parcel of land that they wanted to rezone from Planned Mixed Residential to M-2 (light industrial). The Board held three public hearings and the majority of the citizens that attended were opposed to the rezoning. The Board approved the rezoning. The neighbors claimed that the Board’s approval of the Ordinance was “arbitrary and capricious” and sought to overturn the Board’s approval. The Board and Stanley filed demurrers and the case was dismissed on June 6, 2024. On July 8, 2024, the neighbors appealed and on September 16, 2025, the appellate court affirmed. The zoning changes sought were related to a potential data center development by QTS called \"digital gateway\" which was later cancelled due to other litigation.\n",
     "documents": [
       {
         "title": "Memorandum Opinion",
@@ -6183,7 +6189,7 @@
     "category": "Environmental Law: Pollution Control",
     "docketLink": "https://fcdcfcjs.co.franklin.oh.us/CaseInformationOnline/caseSearch?0IlKKAzr3z13DhezJe4g",
     "status": "Closed",
-    "summary": "The Ohio Environmental Council sued the State of Ohio, challenging air pollution law amendments passed as a part of the state budget passed in 2025. The plaintiffs allege violations of the One Subject Rule of the Ohio State Constitution, which mandates that every bill must contain only one subject, clearly expressed in its title. They allege that the air pollution amendments, which would limit civil nuisance enforcement and prohibit the Ohio EPA from using community air monitoring data, bear no relationship to the state budget. The presiding judge issued a ruling on October 16, 2026, declaring the amendments unconstitutional. \n",
+    "summary": "The Ohio Environmental Council sued the State of Ohio, challenging air pollution law amendments passed as a part of the state budget passed in 2025. The plaintiffs allege violations of the One Subject Rule of the Ohio State Constitution, which mandates that every bill must contain only one subject, clearly expressed in its title. They allege that the air pollution amendments, which would limit civil nuisance enforcement and prohibit the Ohio EPA from using community air monitoring data, bear no relationship to the state budget. One of the concerns of the plaintiffs is that the elimination of these tools to combat air pollution would weaken the ability to monitor and enforce air pollution laws against data centers. The presiding judge issued a ruling on October 16, 2026, declaring the amendments unconstitutional. \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -6559,8 +6565,8 @@
     "shortName": "Blocktree Properties, LLC v. Public Utility District No. 2 of Grant Cnty. Washington",
     "citation": "Blocktree Props., LLC v. Pub. Util. Dist. No.2 of Grant Cnty., No. 19-35277, 2019 WL 5704281 (9th Cir. Nov. 5, 2019) (mem.), aff'g 380 F. Supp. 3d 1102 (E.D. Wash. 2019).",
     "docket": "19-35277",
-    "filingDisplay": "",
-    "yearFiled": null,
+    "filingDisplay": "December 18, 2019",
+    "yearFiled": "2019",
     "location": "Washington",
     "forum": "United States Court of Appeals for the Ninth Circuit",
     "forumType": "Federal",
@@ -6727,7 +6733,7 @@
     "category": "Corporate: Employment",
     "docketLink": "https://www.courts.mo.gov/casenet/cases/newHeader.do?inputVO.caseNumber=26SL-CC07357&inputVO.courtId=CT21&inputVO.isTicket=false#docket",
     "status": "Open",
-    "summary": "Jim Onder owns OnderLaw, a personal injury law firm, and is developing a data center. Jane Doe worked at OnderLaw and claims the firm demonstrated workers compensation discrimination under Missouri Workers’ Compensation Law by firing her after she sought medical leave for work-related stress, violated the Missouri Whistleblower Protection Act by retaliating against her after she refused to attempt to influence the City Council’s decision on tax breaks for data centers, and that Jim Onder sexually assaulted and committed battery against her on multiple occasions. Doe is seeking relief via actual damages (economic and non-economic), nominal and/or statutory damages, punitive damages, pre- and post-judgment interest at the maximum legal rate, declaratory and injunctive relief, costs of this action and attorneys fees. This case is pending as of November 2026.\n",
+    "summary": " OnderLaw is a personal injury law firm, and is developing a data center. Jane Doe worked at OnderLaw and claims the firm committed workers compensation discrimination under Missouri Workers’ Compensation Law by firing her after she sought medical leave for work-related stress, violated the Missouri Whistleblower Protection Act by retaliating against her after she refused to attempt to influence the City Council’s decision on tax breaks for data centers, and that she was sexually assaulted and a victim of battery on multiple occasions. Doe is seeking relief via actual damages (economic and non-economic), nominal and/or statutory damages, punitive damages, pre- and post-judgment interest at the maximum legal rate, declaratory and injunctive relief, costs of this action and attorneys fees. This case is pending as of November 2026.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "Common Law: Torts",
@@ -8089,7 +8095,7 @@
     "id": "tucker-united-v-crowder-no-26-ica-92-w-va-intermediate-ct-ap",
     "shortName": "Tucker United v. Crowder",
     "citation": "Tucker United v. Crowder, No. 26-ICA-92 (W. Va. Intermediate Ct. App. filed Mar. 6, 2026), dismissed for lack of jurisdiction Aug. 26, 2026.",
-    "docket": "26-ICA-92 (Fundamental Data) and 25-ICA-391; and Appeal Number: 25-02-AQB",
+    "docket": "26-ICA-92 ",
     "filingDisplay": "September 12, 2025",
     "yearFiled": "2025",
     "location": "West Virginia",
@@ -8271,7 +8277,7 @@
     "category": "Environmental Law: Adequacy of Environmental Review",
     "docketLink": "https://iapps.courts.state.ny.us/webcivil/FCASeFiledDocsDetail?county_code=GxEjGrXTCcnP0JNhMIP2RQ%3D%3D&txtIndexNo=9rD2_PLUS_eeH_PLUS_A99TpXyGy3Zvg%3D%3D&showMenu=no&isPreRji=N&civilCase=wAwaQdvFjf21PLafZRxR3A%3D%3D",
     "status": "Closed",
-    "summary": "Green Ridge Generation LLC sued the New York State Department of Environmental Conservation in the New York Supreme Court, Yates County, challenging the Department’s denial of its application to renew a Clean Air Act Title V permit for its power plant. Green Ridge sued under New York State administrative law and the Climate Leadership and Community Protection Act. The Supreme Court rejected Green Ridge's challenge, and Green Ridge appealed. The New York Supreme Court, Appellate Division, Fourth Department, summarily dismissed the appeal. See Greenidge Generation, LLC v. New York State Dep't of Env't Conservation, 246 A.D.3d 1374 (N.Y.A.D. 4 Dept. 2026). \n",
+    "summary": "Green Ridge Generation, LLC, a crypto mining company sued the New York State Department of Environmental Conservation in the New York Supreme Court, Yates County, challenging the Department’s denial of its application to renew a Clean Air Act Title V permit for its power plant. Green Ridge sued under New York State administrative law and the Climate Leadership and Community Protection Act. The Supreme Court rejected Green Ridge's challenge, and Green Ridge appealed. The New York Supreme Court, Appellate Division, Fourth Department, summarily dismissed the appeal. See Greenidge Generation, LLC v. New York State Dep't of Env't Conservation, 246 A.D.3d 1374 (N.Y.A.D. 4 Dept. 2026). \n",
     "documents": [
       {
         "title": "Decision, Judgment, and Order",
@@ -8567,7 +8573,7 @@
     "category": "Environmental Law: Pollution Control",
     "docketLink": "https://cdn.mississippitoday.org/uploads/2026/04/21223458/MZX-Tech-LLC-Hearing-Request.pdf",
     "status": "Open",
-    "summary": "Southern Environmental Law Center petitioned the Mississippi Department of Environmental Quality for a formal hearing challenging its issuance of a construction permit that would allow MZX Tech, LLC to install 41 power-generating turbines. Southern Environmental Law Center alleges that the Department violated Mississippi environmental laws requiring emission offsets to mitigate the environmental impact. Southern Environmental Law Center also alleges that the Department failed to follow procedural laws that require agencies to hold meetings open to the public. \n",
+    "summary": "Southern Environmental Law Center petitioned the Mississippi Department of Environmental Quality for a formal hearing challenging its issuance of a construction permit that would allow MZX Tech, LLC to install 41 power-generating turbines for an XAI data center. Southern Environmental Law Center alleges that the Department violated Mississippi environmental laws requiring emission offsets to mitigate the environmental impact. Southern Environmental Law Center also alleges that the Department failed to follow procedural laws that require agencies to hold meetings open to the public. \n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
@@ -8818,8 +8824,8 @@
     "corporateEntities": "",
     "category": "Land Use Planning and Zoning: Substantive Planning Decisions",
     "docketLink": "https://www.oscn.net/dockets/GetCaseInformation.aspx?db=tulsa&number=CV-2026-509",
-    "status": "Appealed",
-    "summary": "The plaintiff challenged an annexation of property by the City of Sand Springs for the development of a data center. The City responded with motions to dismiss with prejudice which were denied but a motion to change venue was granted. Several rulings are being appealed by the defendants.\n",
+    "status": "Open",
+    "summary": "The plaintiff challenged an annexation of property by the City of Sand Springs for the development of a data center. The City responded with motions to dismiss with prejudice which were denied. The Oklahoma attorney general filed a motion to intervene in October, 2026 and is seeking to further challenge the city's annexation. The case is ongoing.\n",
     "documents": [],
     "lawType": "Statutory",
     "secondaryCategory": "",
